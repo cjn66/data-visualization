@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>深圳旅行规划师 · 高德地图</title>
+<style>
+* { box-sizing:border-box }
+body { margin:0; color:#16382e; font:14px/1.55 "Microsoft YaHei",sans-serif }
+button,input,select { font:inherit; border:1px solid #d1e0d8; border-radius:8px; background:white;
+  color:#16382e; padding:8px 14px; min-height:40px }
+button { cursor:pointer; font-weight:600 }
+button:hover { background:#e7f4ec }
+button:disabled { cursor:default; color:#81958e; background:#f4f6f5 }
+button[aria-pressed=true],button.primary { background:#176044; color:white; border-color:#176044 }
+button.primary:hover { background:#124a35 }
+button:focus-visible,input:focus-visible,select:focus-visible { outline:3px solid #81b79c; outline-offset:2px }
+nav,form,.actions { display:flex; flex-wrap:wrap; gap:8px; align-items:center }
+nav { margin:3px 0 12px }
+nav button { border:0; background:#edf4f0 }
+form { margin-bottom:12px }
+input { min-width:110px; flex:1 }
+[hidden] { display:none !important }
+main { display:grid; grid-template-columns:minmax(0,1fr) minmax(235px,32%); border:1px solid #d9e4dc;
+  border-radius:14px; overflow:hidden; height:490px; background:#f5f8f6 }
+#map { width:100%; height:100%; background:#eaf0eb }
+aside { padding:18px; background:white; overflow:auto; border-left:1px solid #d9e4dc }
+aside h2 { font-size:19px; line-height:1.5; margin:0 0 8px }
+aside p { margin:3px 0 10px; color:#566c61 }
+#status { white-space:pre-line; color:#325747; margin-bottom:8px }
+#status[data-state=error] { color:#a03928 }
+article { border-top:1px solid #e1eae4; padding:12px 0 7px }
+article strong { display:block }
+article button { font-size:13px; min-height:31px; padding:4px 9px }
+a { display:inline-block; color:#166348; margin:3px 0 10px }
+ol { padding-left:22px; margin:10px 0 }
+li { padding:4px 0 }
+small { display:block; color:#657c70; margin-top:8px }
+@media(max-width:650px){
+ main { grid-template-columns:1fr; grid-template-rows:260px 1fr; height:460px }
+ aside { padding:10px 14px; border-top:1px solid #d9e4dc; border-left:0 }
+ nav button,button,input,select { padding:7px 9px; font-size:13px }
+}
+</style>
+</head>
+<body>
+<nav aria-label="地图功能">
+  <button data-tab="route" aria-pressed="true">路线规划</button>
+  <button data-tab="dining" aria-pressed="false">周边餐饮</button>
+  <button data-tab="search" aria-pressed="false">地点搜索</button>
+</nav>
+<form id="route">
+  <select aria-label="出行方式" id="mode"><option value="walk">步行</option><option value="car">驾车</option></select>
+  <button class="primary" type="submit" disabled>查询路线</button>
+</form>
+<form id="dining" hidden>
+  <select id="focus" aria-label="查找中心"><option value="0">起点附近</option><option value="1">终点附近</option></select>
+  <select id="radius" aria-label="搜索半径"><option value="500">500 米</option><option value="1000" selected>1 公里</option><option value="1500">1.5 公里</option><option value="2500">2.5 公里</option></select>
+  <button class="primary" type="submit" disabled>查找餐饮</button>
+</form>
+<form id="search" hidden>
+  <input aria-label="深圳地点关键词" id="query" maxlength="80" required placeholder="输入深圳地点名称" value="莲花山公园">
+  <button class="primary" type="submit" disabled>搜索深圳</button>
+</form>
+<main>
+  <div id="map" aria-label="高德在线地图"></div>
+  <aside aria-live="polite">
+    <h2 id="title">深圳</h2>
+    <div id="status">正在加载高德地图…</div>
+    <div id="results"></div>
+  </aside>
+</main>
+<small>路程和预计用时以查询结果为准。地点评分与人均消费仅在高德提供时显示。</small>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const sections = { route: "路线规划", dining: "周边餐饮", search: "地点搜索" };
+const input = new TextDecoder().decode(Uint8Array.from(
+  atob(location.hash.slice(1).replace(/-/g,"+").replace(/_/g,"/")), ch => ch.charCodeAt(0)
+));
+const stops = JSON.parse(input);
+let map, locations = [], routing, pins = [], resultsPins = [], activeTab = "route";
+let generation = 0, timer, ready = false, busy = false;
+const statusBox = byId("status"), results = byId("results");
+const buttons = document.querySelectorAll("nav button");
+
+function element(tag, text, parent = results) {
+  const node = document.createElement(tag);
+  node.textContent = text;
+  parent.append(node);
+  return node;
+}
+function updateControls() {
+  document.querySelectorAll("form").forEach(form => {
+    const needsPoints = form.id !== "search" && (locations.length === 0 || (form.id === "route" && locations.length < 2));
+    form.querySelector("button").disabled = !ready || busy || needsPoints;
+  });
+  byId("focus").options[1].disabled = locations.length < 2;
+}
+function message(text, state) {
+  statusBox.textContent = text;
+  statusBox.dataset.state = state;
+  busy = state === "loading";
+  updateControls();
+}
+function failed(info) {
+  clearTimeout(timer);
+  const known = String(info || "").match(/INVALID_USER_KEY|USERKEY_PLAT_NOMATCH|INVALID_USER_SCODE|INVALID_USER_SIGNATURE|INVALID_USER_DOMAIN|USER_DAILY_QUERY_OVER_LIMIT|CUQPS_HAS_EXCEEDED_THE_LIMIT|SERVICE_NOT_AVAILABLE|NO_DATA|NETWORK_ERROR/);
+  const problem = known ? "（" + known[0] + "）" : "";
+  message("高德服务暂时未返回可用结果" + problem + "。请检查网络、Web 端配置与服务权限后重试。", "error");
+  if (!ready || !locations.length) {
+    const retry = element("button", "重新加载地图");
+    retry.onclick = () => location.reload();
+  }
+}
+function clearResults() {
+  generation++;
+  clearTimeout(timer);
+  if (routing) routing.clear();
+  if (resultsPins.length) map.remove(resultsPins);
+  resultsPins = [];
+  results.replaceChildren();
+}
+function showStops() {
+  if (!locations.length) return;
+  pins.forEach(pin => pin.setMap(null));
+  pins = locations.map((position, index) => new AMap.Marker({
+    map, position, title: stops[index].name, zIndex:120,
+    label: {direction:"top", content:index === 0 ? "起点" : "终点"}
+  }));
+  if (pins.length === 1) map.setZoomAndCenter(15, locations[0]);
+  else map.setFitView(pins, true, [68,42,46,42], 16);
+}
+function chooseTab(id) {
+  activeTab = id;
+  buttons.forEach(btn => btn.setAttribute("aria-pressed", String(btn.dataset.tab === id)));
+  Object.keys(sections).forEach(name => byId(name).hidden = name !== id);
+  byId("title").textContent = sections[id];
+  if (!ready) return;
+  clearResults();
+  showStops();
+  const hints = {
+    route: locations.length === 2 ? stops.map(s => s.name).join(" → ") : "选择两个地点后查询步行或驾车路线。",
+    dining: "搜索起点或终点附近的餐饮，点击结果可在地图上定位。",
+    search: "按关键词搜索深圳市内的景点、公园与商圈。"
+  };
+  message(hints[id], "ready");
+}
+buttons.forEach(btn => btn.onclick = () => chooseTab(btn.dataset.tab));
+for (const field of ["mode", "focus", "radius", "query"]) {
+  byId(field).addEventListener("input", () => {
+    if (ready && (busy || statusBox.dataset.state !== "ready")) chooseTab(activeTab);
+  });
+}
+function startSearch() {
+  clearResults();
+  const ticket = generation;
+  message("正在查询高德…", "loading");
+  timer = setTimeout(() => { generation++; failed("NETWORK_ERROR"); }, 22000);
+  return (callback) => (status, data) => {
+    if (ticket !== generation) return;
+    clearTimeout(timer);
+    if (status === "no_data") return message("没有找到匹配结果，请更换关键词、位置或出行方式。", "empty");
+    if (status !== "complete" || !data) return failed(data && (data.info || data));
+    callback(data);
+  };
+}
+function formatDistance(metres) {
+  return metres < 1000 ? Math.round(metres) + " 米" : (metres / 1000).toFixed(2) + " 公里";
+}
+byId("route").onsubmit = event => {
+  event.preventDefault();
+  if (busy || locations.length !== 2) return;
+  const handle = startSearch();
+  const mode = byId("mode").value;
+  const Planner = mode === "walk" ? AMap.Walking : AMap.Driving;
+  routing = new Planner({map, hideMarkers:true, autoFitView:true});
+  routing.search(locations[0], locations[1], handle(data => {
+    const route = data.routes?.[0];
+    if (!route || !Number.isFinite(Number(route.distance))) return failed("NO_DATA");
+    const minutes = Math.ceil(Number(route.time) / 60);
+    const travel = mode === "walk" ? "步行" : "驾车";
+    message(travel + " " + formatDistance(Number(route.distance)) + (Number.isFinite(minutes) ? " · 约 " + minutes + " 分钟" : ""), "done");
+    element("p", stops.map(s => s.name).join(" → "));
+    const encodeStop = i => [locations[i].getLng(), locations[i].getLat(), stops[i].name].join(",");
+    const link = element("a","在高德地图打开");
+    link.href = "https://uri.amap.com/navigation?" + new URLSearchParams({from:encodeStop(0), to:encodeStop(1), mode, callnative:"0"});
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    const list = element("ol", "");
+    (route.steps || []).forEach(step => {
+      if (step.instruction) element("li", step.instruction, list);
+    });
+    byId("results").parentElement.scrollTop = 0;
+  }));
+};
+function displayResults(data) {
+  const pois = data.poiList?.pois || [];
+  if (!pois.length) return message("此范围内暂无匹配地点。", "empty");
+  message("本页找到 " + pois.length + " 个地点", "done");
+  for (const [index, poi] of pois.entries()) {
+    const entry = element("article", "");
+    element("strong", (index + 1) + ". " + poi.name, entry);
+    if (poi.address?.length) element("p", String(poi.address), entry);
+    const details = [];
+    if (activeTab === "dining" && poi.distance != null && Number.isFinite(Number(poi.distance))) details.push(formatDistance(Number(poi.distance)));
+    const rating = Number(poi.biz_ext?.rating || poi.business?.rating);
+    const cost = Number(poi.biz_ext?.cost || poi.business?.cost);
+    if (rating > 0) details.push("评分 " + rating);
+    if (cost > 0) details.push("人均 ¥" + cost);
+    if (details.length) element("p", details.join(" · "), entry);
+    if (!poi.location) continue;
+    const marker = new AMap.Marker({map, position:poi.location, title:poi.name, label:{content:String(index + 1), direction:"top"}});
+    marker.on("click", () => entry.scrollIntoView({block:"nearest"}));
+    resultsPins.push(marker);
+    element("button", "在地图定位", entry).onclick = () => map.setZoomAndCenter(17, poi.location);
+  }
+  if (resultsPins.length) map.setFitView(resultsPins, true, [55,36,45,36], 16);
+  results.parentElement.scrollTop = 0;
+}
+byId("search").onsubmit = event => {
+  event.preventDefault();
+  const keyword = byId("query").value.trim();
+  if (!keyword || busy || !ready) return;
+  const handle = startSearch();
+  new AMap.PlaceSearch({city:"440300", citylimit:true, extensions:"all", pageSize:8}).search(keyword, handle(displayResults));
+};
+byId("dining").onsubmit = event => {
+  event.preventDefault();
+  if (busy || !locations.length) return;
+  const handle = startSearch();
+  const search = new AMap.PlaceSearch({city:"440300", type:"餐饮服务", extensions:"all", pageSize:8});
+  search.searchNearBy("", locations[Number(byId("focus").value)], Number(byId("radius").value), handle(displayResults));
+};
+function initialize() {
+  try {
+    map = new AMap.Map("map", {zoom:11, center:[114.06,22.55], viewMode:"2D", resizeEnable:true});
+    AMap.plugin(["AMap.PlaceSearch","AMap.Driving","AMap.Walking","AMap.Scale","AMap.ToolBar"], () => {
+      map.addControl(new AMap.Scale());
+      map.addControl(new AMap.ToolBar({position:"RT"}));
+      AMap.convertFrom(stops.map(s => s.point), "gps", (status, result) => {
+        clearTimeout(timer);
+        ready = true;
+        results.replaceChildren();
+        if (status !== "complete" || result.locations?.length !== stops.length) {
+          failed(result?.info);
+          return;
+        }
+        locations = result.locations;
+        chooseTab(activeTab);
+      });
+    });
+  } catch { failed("NETWORK_ERROR"); }
+}
+window.addEventListener("hashchange", () => location.reload());
+window._AMapSecurityConfig = {serviceHost: location.origin + location.pathname.replace(/\/map$/, "/_AMapService")};
+const sdk = document.createElement("script");
+sdk.src = "https://webapi.amap.com/maps?v=2.0&key=__AMAP_JS_KEY__";
+sdk.onload = initialize;
+sdk.onerror = () => failed("NETWORK_ERROR");
+timer = setTimeout(() => failed("NETWORK_ERROR"), 25000);
+document.head.append(sdk);
+</script>
+</body>
+</html>

@@ -1,0 +1,21 @@
+﻿attraction_id,name,district,grade,address,source_url,assessment_year,parent_attraction,remarks,rated_entity,poi_id,latitude,longitude,coordinate_source,coordinate_kind,coordinate_note
+A-01,世界之窗,南山区,5A,深圳市南山区深南大道9037号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2007,华侨城旅游度假区,社会投资建设,华侨城旅游度假区,way/236402460,22.5375058,113.9686115,https://www.openstreetmap.org/way/236402460,面内代表点,同名世界之窗
+A-02,锦绣中华民俗文化村,南山区,5A,深圳市南山区深南大道9012号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2007,华侨城旅游度假区,社会投资建设,华侨城旅游度假区,way/236402467,22.5333761,113.9836201,https://www.openstreetmap.org/way/236402467,面内代表点,OSM 简称锦绣中华民俗村
+A-03,欢乐谷,南山区,5A,深圳市南山区侨城西街18号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2007,华侨城旅游度假区,社会投资建设,华侨城旅游度假区,way/181234737,22.5446307,113.9753562,https://www.openstreetmap.org/way/181234737,面内代表点,同名欢乐谷
+A-04,欢乐海岸,南山区,5A,深圳市南山区沙河街道滨海大道2008号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2007,华侨城旅游度假区,社会投资建设,华侨城旅游度假区,,22.525953,113.983004,https://www.openstreetmap.org/way/322631274,面内代表点,OSM 欢乐海岸综合体范围
+A-05,观澜湖旅游休闲度假区,龙华区,5A,深圳市龙华区观澜高尔夫大道1号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2011,,社会投资建设,观澜湖旅游休闲度假区,,22.741905,114.070397,https://www.openstreetmap.org/way/270103804,景区内代表点,取深圳侧高尔夫球会会所范围内的代表点
+A-06,东部华侨城,盐田区,4A,深圳市盐田区大梅沙东部华侨城旅游度假区,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2014,,社会投资建设,东部华侨城,relation/8903046,22.6143364,114.2982315,https://www.openstreetmap.org/relation/8903046,景区内代表点,取东部华侨城大侠谷的代表点
+A-07,青青世界,南山区,4A,深圳市南山区月亮湾青青路1号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2011,,社会投资建设,青青世界,way/379914112,22.5045009,113.896387,https://www.openstreetmap.org/way/379914112,面内代表点,同名青青世界
+A-08,深圳市野生动物园,南山区,4A,深圳市南山区西丽湖路东侧,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2011,,社会投资建设,深圳市野生动物园,way/249696516,22.5998002,113.9682793,https://www.openstreetmap.org/way/249696516,面内代表点,OSM 名称深圳野生动物园
+A-09,仙湖植物园,罗湖区,4A,深圳市罗湖区莲塘仙湖路160号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2007,,政府投资建设,仙湖植物园,way/270859682,22.5807887,114.1757386,https://www.openstreetmap.org/way/270859682,面内代表点,同名仙湖植物园
+A-10,海上田园,宝安区,4A,深圳市宝安区沙井街道民主大道,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2009,,社会投资建设,海上田园,way/316491108,22.7280055,113.7670511,https://www.openstreetmap.org/way/316491108,面内代表点,同名海上田园
+A-11,光明农场大观园,光明区,4A,深圳市光明区光明体育公园路,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2017,,社会投资建设,光明农场大观园,way/1274564885,22.7633667,113.9563116,https://www.openstreetmap.org/way/1274564885,面内代表点,同名光明农场大观园
+A-12,观澜山水田园旅游文化园,龙华区,4A,深圳市龙华区观澜街道君子布环观南路,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2009,,社会投资建设,观澜山水田园旅游文化园,way/1369006199,22.7169728,114.1019124,https://www.openstreetmap.org/way/1369006199,面内代表点,OSM 简称观澜山水田园
+A-13,水底山旅游度假区,深汕特别合作区,4A,深圳市深汕特别合作区赤石镇明热村,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2018,,社会投资建设,水底山旅游度假区,,22.90034,114.999501,https://www.openstreetmap.org/way/1075365106,面内代表点,OSM 水底山温泉庄园；位于深汕特别合作区；市界 POI 样本未覆盖该合作区
+A-14,深圳市欢乐港湾旅游景区,宝安区,4A,深圳市宝安区新安街道海天路与宝华路交汇处,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2024,,社会投资建设,深圳市欢乐港湾旅游景区,way/771513760,22.5463106,113.881011,https://www.openstreetmap.org/way/771513760,面内代表点,OSM 简称欢乐港湾
+A-15,东山鹿嘴旅游区,大鹏新区,4A,深圳市大鹏新区南澳街道东山社区新东路,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2026,,社会投资建设,东山鹿嘴旅游区,,22.542858,114.60382,https://www.openstreetmap.org/way/989782519,景区内代表点,取东山鹿嘴旅游区内鹿嘴山庄的代表点
+A-16,地王观光·深港之窗,罗湖区,3A,深圳市罗湖区深南东路5002号地王大厦,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2011,,社会投资建设,地王观光·深港之窗,node/350322950,22.5451406,114.105598,https://www.openstreetmap.org/node/350322950,OSM 节点,同名地王观光·深港之窗
+A-17,华强北步行街景区,福田区,3A,深圳市福田区华强北步行街,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2019,,开放型景区,华强北步行街景区,node/2897473429,22.5492689,114.0841432,https://www.openstreetmap.org/node/2897473429,景区代表节点,使用 OSM 华强北游览景点标记
+A-18,光明红木文化小镇,光明区,3A,深圳市光明区公明街道上村社区民生大道2号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2020,,社会投资建设,光明红木文化小镇,,22.785812,113.905945,https://www.openstreetmap.org/way/1301456949,面内代表点,OSM 红满庭红木文化小镇；正式地址与光明区文旅资料核对
+A-19,玫瑰海岸文化旅游度假区,大鹏新区,3A,深圳市大鹏新区玫瑰海岸文化旅游度假区,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2019,,社会投资建设,玫瑰海岸文化旅游度假区,way/201564057,22.6114246,114.3718232,https://www.openstreetmap.org/way/201564057,面内代表点,OSM 简称玫瑰海岸
+A-20,甘坑古镇文化旅游区,龙岗区,3A,深圳市龙岗区吉华街道甘坑社区甘李路18号,https://wtl.sz.gov.cn/ggfw/lyl/jqjdylb/,2022,,社会投资建设,甘坑古镇文化旅游区,way/1039077937,22.6589693,114.0995854,https://www.openstreetmap.org/way/1039077937,面内代表点,OSM 名称甘坑客家小镇

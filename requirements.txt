@@ -1,0 +1,17 @@
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.12,<2
+matplotlib>=3.8,<4
+seaborn>=0.13.2,<1
+scikit-learn>=1.4,<2
+threadpoolctl>=3.2,<4
+pyproj>=3.6,<4
+streamlit>=1.68,<2
+altair>=5.5,<7
+pydeck>=0.9,<1
+requests>=2.32,<3
+tzdata>=2025.1
+pypdf>=6,<7
+xlrd>=2.0,<3
+beautifulsoup4>=4.12,<5
+lxml>=5.2,<7

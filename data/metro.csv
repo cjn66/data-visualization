@@ -1,0 +1,373 @@
+﻿poi_id,name,category,district,latitude,longitude,source_url,name_osm,name_en,osm_tag,coordinate_kind
+node/12282455611,上村,地铁站,光明区,22.7876944,113.88946,https://www.openstreetmap.org/node/12282455611,上村,Shangcun,railway=station; station=subway,OSM 节点
+node/12282455614,下村,地铁站,光明区,22.7963557,113.8896898,https://www.openstreetmap.org/node/12282455614,下村,Xiacun,railway=station; station=subway,OSM 节点
+node/10228156814,中大,地铁站,光明区,22.7993363,113.9484996,https://www.openstreetmap.org/node/10228156814,中大,Sun Yat-sen University,railway=station; station=subway,OSM 节点
+node/9062166392,光明,地铁站,光明区,22.7747902,113.9403109,https://www.openstreetmap.org/node/9062166392,光明,Guangming,railway=station; station=subway,OSM 节点
+node/13100064714,光明城,地铁站,光明区,22.7357419,113.9486957,https://www.openstreetmap.org/node/13100064714,光明城,Guangmingcheng,railway=station; station=subway,OSM 节点
+node/9062166393,光明大街,地铁站,光明区,22.7650404,113.9379399,https://www.openstreetmap.org/node/9062166393,光明大街,Guangming St,railway=station; station=subway,OSM 节点
+node/12282455610,公明广场,地铁站,光明区,22.7793727,113.8881168,https://www.openstreetmap.org/node/12282455610,公明广场,Gongming Square,railway=station; station=subway,OSM 节点
+node/9062166388,公明广场,地铁站,光明区,22.7808982,113.8861069,https://www.openstreetmap.org/node/9062166388,公明广场,Gongming Square,railway=station; station=subway,OSM 节点
+node/14137759355,凤凰城,地铁站,光明区,22.7514372,113.9288958,https://www.openstreetmap.org/node/14137759355,凤凰城,Fenghuang Town,railway=station; station=subway,OSM 节点
+node/9062166387,合水口,地铁站,光明区,22.7846703,113.8761045,https://www.openstreetmap.org/node/9062166387,合水口,Heshuikou,railway=station; station=subway,OSM 节点
+node/10228156815,圳美,地铁站,光明区,22.7911953,113.9443152,https://www.openstreetmap.org/node/10228156815,圳美,Zhenmei,railway=station; station=subway,OSM 节点
+node/12282455604,将围,地铁站,光明区,22.7597761,113.9010755,https://www.openstreetmap.org/node/12282455604,将围,Jiangwei,railway=station; station=subway,OSM 节点
+node/13971105445,德雅路,地铁站,光明区,22.7416557,113.942321,https://www.openstreetmap.org/node/13971105445,德雅路,Deya Rd,railway=station; station=subway,OSM 节点
+node/12282455607,新庄,地铁站,光明区,22.7691603,113.8978528,https://www.openstreetmap.org/node/12282455607,新庄,Xinzhuang,railway=station; station=subway,OSM 节点
+node/13064959177,月亮路,地铁站,光明区,22.7495046,113.9060454,https://www.openstreetmap.org/node/13064959177,月亮路,Yueliang Rd,railway=station; station=subway,OSM 节点
+node/12282455616,李松蓢,地铁站,光明区,22.8074912,113.8894053,https://www.openstreetmap.org/node/12282455616,李松蓢,Lisonglang,railway=station; station=subway,OSM 节点
+node/9062166390,楼村,地铁站,光明区,22.7789528,113.9185386,https://www.openstreetmap.org/node/9062166390,楼村,Loucun,railway=station; station=subway,OSM 节点
+node/10228156813,深理工,地铁站,光明区,22.8097415,113.9643658,https://www.openstreetmap.org/node/10228156813,深理工,SUAT,railway=station; station=subway,OSM 节点
+node/13100064712,碧眼,地铁站,光明区,22.7616886,113.9462443,https://www.openstreetmap.org/node/13100064712,碧眼,Biyan,railway=station; station=subway,OSM 节点
+node/9062166391,科学公园,地铁站,光明区,22.7804966,113.929244,https://www.openstreetmap.org/node/9062166391,科学公园,Science Park,railway=station; station=subway,OSM 节点
+node/13971105448,红坳公园,地铁站,光明区,22.726407,113.941285,https://www.openstreetmap.org/node/13971105448,红坳公园,Hong'ao Park,railway=station; station=subway,OSM 节点
+node/9062166389,红花山,地铁站,光明区,22.7809074,113.9018787,https://www.openstreetmap.org/node/9062166389,红花山,Honghuashan,railway=station; station=subway,OSM 节点
+node/9062166386,薯田埔,地铁站,光明区,22.7840518,113.8630544,https://www.openstreetmap.org/node/9062166386,薯田埔,Shutianpu,railway=station; station=subway,OSM 节点
+node/13100064713,虹桥公园,地铁站,光明区,22.7531861,113.9452587,https://www.openstreetmap.org/node/13100064713,虹桥公园,Hongqiao Park,railway=station; station=subway,OSM 节点
+node/9062166394,长圳,地铁站,光明区,22.7293188,113.9260629,https://www.openstreetmap.org/node/9062166394,长圳,Changzhen,railway=station; station=subway,OSM 节点
+node/6715085264,世界之窗,地铁站,南山区,22.539854,113.969307,https://www.openstreetmap.org/node/6715085264,世界之窗,Window of the World,railway=station; station=subway,OSM 节点
+node/6715085272,东角头,地铁站,南山区,22.4891582,113.9264123,https://www.openstreetmap.org/node/6715085272,东角头,Dongjiaotou,railway=station; station=subway,OSM 节点
+node/10210996804,中山公园,地铁站,南山区,22.5496509,113.9184616,https://www.openstreetmap.org/node/10210996804,中山公园,Zhongshan Park,railway=station; station=subway,OSM 节点
+node/12456006175,人才公园,地铁站,南山区,22.5148809,113.9383043,https://www.openstreetmap.org/node/12456006175,人才公园,Talent Park,railway=station; station=subway,OSM 节点
+node/6753412232,侨城东,地铁站,南山区,22.5354178,113.9914607,https://www.openstreetmap.org/node/6753412232,侨城东,Qiaocheng East,railway=station; station=subway,OSM 节点
+node/6710377522,侨城北,地铁站,南山区,22.5471125,113.9839745,https://www.openstreetmap.org/node/6710377522,侨城北,Qiaocheng North,railway=station; station=subway,OSM 节点
+node/6503565370,前海湾,地铁站,南山区,22.5403059,113.8927681,https://www.openstreetmap.org/node/6503565370,前海湾,Qianhaiwan,railway=station; station=subway,OSM 节点
+node/6836123690,前湾,地铁站,南山区,22.5248447,113.8906677,https://www.openstreetmap.org/node/6836123690,前湾,Qianwan,railway=station; station=subway,OSM 节点
+node/6836123691,前湾公园,地铁站,南山区,22.5197971,113.8853973,https://www.openstreetmap.org/node/6836123691,前湾公园,Qianwan Park,railway=station; station=subway,OSM 节点
+node/12456024436,北大,地铁站,南山区,22.5968908,113.9735271,https://www.openstreetmap.org/node/12456024436,北大,Peking University,railway=station; station=subway,OSM 节点
+node/6690635995,华侨城,地铁站,南山区,22.5364467,113.9804886,https://www.openstreetmap.org/node/6690635995,华侨城,OCT,railway=station; station=subway,OSM 节点
+node/10111219622,南光,地铁站,南山区,22.5194767,113.9196472,https://www.openstreetmap.org/node/10111219622,南光,Nanguang,railway=station; station=subway,OSM 节点
+node/10210996803,南头古城,地铁站,南山区,22.5403527,113.9194304,https://www.openstreetmap.org/node/10210996803,南头古城,Nantou Ancient City,railway=station; station=subway,OSM 节点
+node/6503565369,南山,地铁站,南山区,22.527154,113.9187026,https://www.openstreetmap.org/node/6503565369,南山,Nanshan,railway=station; station=subway,OSM 节点
+node/7051840954,南山书城,地铁站,南山区,22.5214793,113.9235746,https://www.openstreetmap.org/node/7051840954,南山书城,Nanshan Book Mall,railway=station; station=subway,OSM 节点
+node/7051840957,南油,地铁站,南山区,22.5135563,113.9212265,https://www.openstreetmap.org/node/7051840957,南油,Nanyou,railway=station; station=subway,OSM 节点
+node/7051847790,南油西,地铁站,南山区,22.5123465,113.9134979,https://www.openstreetmap.org/node/7051847790,南油西,Nanyou West,railway=station; station=subway,OSM 节点
+node/10210996814,同乐南,地铁站,南山区,22.5593325,113.9139656,https://www.openstreetmap.org/node/10210996814,同乐南,Tongle South,railway=station; station=subway,OSM 节点
+node/14137759352,后海,地铁站,南山区,22.5206564,113.9384973,https://www.openstreetmap.org/node/14137759352,后海,Houhai,railway=station; station=subway,OSM 节点
+node/6715085268,后海,地铁站,南山区,22.5203848,113.9353794,https://www.openstreetmap.org/node/6715085268,后海,Houhai,railway=station; station=subway,OSM 节点
+node/10111219650,四海,地铁站,南山区,22.5033048,113.9170382,https://www.openstreetmap.org/node/10111219650,四海,Sihai,railway=station; station=subway,OSM 节点
+node/5214636461,塘朗,地铁站,南山区,22.5928643,113.9947336,https://www.openstreetmap.org/node/5214636461,塘朗,Tanglang,railway=station; station=subway,OSM 节点
+node/13452687740,大学城,地铁站,南山区,22.5850344,113.9602375,https://www.openstreetmap.org/node/13452687740,大学城,University Town,railway=station; station=subway,OSM 节点
+node/6690635992,大新,地铁站,南山区,22.5352462,113.9103546,https://www.openstreetmap.org/node/6690635992,大新,Daxin,railway=station; station=subway,OSM 节点
+node/10111219606,太子湾,地铁站,南山区,22.4761311,113.9068609,https://www.openstreetmap.org/node/10111219606,太子湾,Taiziwan,railway=station; station=subway,OSM 节点
+node/6836123692,妈湾,地铁站,南山区,22.5112033,113.8809707,https://www.openstreetmap.org/node/6836123692,妈湾,Mawan,railway=station; station=subway,OSM 节点
+node/10111219544,左炮台东,地铁站,南山区,22.4734087,113.8962603,https://www.openstreetmap.org/node/10111219544,左炮台东,Zuopaitai East,railway=station; station=subway,OSM 节点
+node/7051847797,怡海,地铁站,南山区,22.5186357,113.8980481,https://www.openstreetmap.org/node/7051847797,怡海,Yihai,railway=station; station=subway,OSM 节点
+node/6836123689,桂湾,地铁站,南山区,22.5344306,113.8928669,https://www.openstreetmap.org/node/6836123689,桂湾,Guiwan,railway=station; station=subway,OSM 节点
+node/6745828848,桃园,地铁站,南山区,22.5353507,113.9198061,https://www.openstreetmap.org/node/6745828848,桃园,Taoyuan,railway=station; station=subway,OSM 节点
+node/7090437399,桃源村,地铁站,南山区,22.5628537,113.9769577,https://www.openstreetmap.org/node/7090437399,桃源村,Taoyuancun,railway=station; station=subway,OSM 节点
+node/7051847800,梦海,地铁站,南山区,22.5221008,113.8937975,https://www.openstreetmap.org/node/7051847800,梦海,Menghai,railway=station; station=subway,OSM 节点
+node/6715085273,水湾,地铁站,南山区,22.4914656,113.914817,https://www.openstreetmap.org/node/6715085273,水湾,Shuiwan,railway=station; station=subway,OSM 节点
+node/10111219662,海上世界,地铁站,南山区,22.4880191,113.9088351,https://www.openstreetmap.org/node/10111219662,海上世界,Sea World,railway=station; station=subway,OSM 节点
+node/6715085274,海上世界,地铁站,南山区,22.4881293,113.9101589,https://www.openstreetmap.org/node/6715085274,海上世界,Sea World,railway=station; station=subway,OSM 节点
+node/6715085270,海月,地铁站,南山区,22.5031277,113.9329249,https://www.openstreetmap.org/node/6715085270,海月,Haiyue,railway=station; station=subway,OSM 节点
+node/11170912278,深云,地铁站,南山区,22.559407,113.9888592,https://www.openstreetmap.org/node/11170912278,深云,Shenyun,railway=station; station=subway,OSM 节点
+node/12456006180,深圳湾口岸,地铁站,南山区,22.5060327,113.9453543,https://www.openstreetmap.org/node/12456006180,深圳湾口岸,Shenzhen Bay Checkpoint,railway=station; station=subway,OSM 节点
+node/12456016670,深大,地铁站,南山区,22.5405167,113.9406631,https://www.openstreetmap.org/node/12456016670,深大,Shenzhen University,railway=station; station=subway,OSM 节点
+node/6745828847,深大,地铁站,南山区,22.5411039,113.9389034,https://www.openstreetmap.org/node/6745828847,深大,Shenzhen University,railway=station; station=subway,OSM 节点
+node/12456024437,深大丽湖,地铁站,南山区,22.595842,113.9834192,https://www.openstreetmap.org/node/12456024437,深大丽湖,SZU Lihu Campus,railway=station; station=subway,OSM 节点
+node/7051840952,深大南,地铁站,南山区,22.5290519,113.9310244,https://www.openstreetmap.org/node/7051840952,深大南,Shenzhen University South,railway=station; station=subway,OSM 节点
+node/3433943210,深湾,地铁站,南山区,22.5260191,113.9736703,https://www.openstreetmap.org/node/3433943210,深湾,Shenwan,railway=station; station=subway,OSM 节点
+node/6715085271,湾厦,地铁站,南山区,22.4965491,113.9336953,https://www.openstreetmap.org/node/6715085271,湾厦,Wanxia,railway=station; station=subway,OSM 节点
+node/9327214022,珠光,地铁站,南山区,22.5713017,113.9557754,https://www.openstreetmap.org/node/9327214022,珠光,Zhuguang,railway=station; station=subway,OSM 节点
+node/13411831083,留仙洞,地铁站,南山区,22.5847809,113.9390448,https://www.openstreetmap.org/node/13411831083,留仙洞,Liuxiandong,railway=station; station=subway,OSM 节点
+node/6712237114,留仙洞,地铁站,南山区,22.583563,113.9390833,https://www.openstreetmap.org/node/6712237114,留仙洞,Liuxiandong,railway=station; station=subway,OSM 节点
+node/6715085269,登良,地铁站,南山区,22.5119037,113.9327837,https://www.openstreetmap.org/node/6715085269,登良,Dengliang,railway=station; station=subway,OSM 节点
+node/6745828846,白石洲,地铁站,南山区,22.5424968,113.9622543,https://www.openstreetmap.org/node/6745828846,白石洲,Baishizhou,railway=station; station=subway,OSM 节点
+node/13411831082,百旺,地铁站,南山区,22.6252355,113.9341646,https://www.openstreetmap.org/node/13411831082,百旺,Baiwang,railway=station; station=subway,OSM 节点
+node/13411831084,石鼓,地铁站,南山区,22.5777375,113.9391578,https://www.openstreetmap.org/node/13411831084,石鼓,Shigu,railway=station; station=subway,OSM 节点
+node/14137759353,科苑,地铁站,南山区,22.5293658,113.94099,https://www.openstreetmap.org/node/14137759353,科苑,Keyuan,railway=station; station=subway,OSM 节点
+node/14137759354,粤海门,地铁站,南山区,22.5352217,113.9407455,https://www.openstreetmap.org/node/14137759354,粤海门,Yuehaimen,railway=station; station=subway,OSM 节点
+node/6715085265,红树湾,地铁站,南山区,22.527994,113.9633397,https://www.openstreetmap.org/node/6715085265,红树湾,Hongshuwan,railway=station; station=subway,OSM 节点
+node/9062301242,红树湾南,地铁站,南山区,22.526104,113.9664581,https://www.openstreetmap.org/node/9062301242,红树湾南,Hongshuwan South,railway=station; station=subway,OSM 节点
+node/10111219654,花果山,地铁站,南山区,22.4972856,113.9141015,https://www.openstreetmap.org/node/10111219654,花果山,Huaguoshan,railway=station; station=subway,OSM 节点
+node/9062205659,茶光,地铁站,南山区,22.5771019,113.9494436,https://www.openstreetmap.org/node/9062205659,茶光,Chaguang,railway=station; station=subway,OSM 节点
+node/7051847794,荔林,地铁站,南山区,22.5148217,113.9084735,https://www.openstreetmap.org/node/7051847794,荔林,Litchi Orchards,railway=station; station=subway,OSM 节点
+node/6836123694,荔湾,地铁站,南山区,22.5011681,113.8882928,https://www.openstreetmap.org/node/6836123694,荔湾,Liwan,railway=station; station=subway,OSM 节点
+node/6715085276,蛇口港,地铁站,南山区,22.4797136,113.9073872,https://www.openstreetmap.org/node/6715085276,蛇口港,Shekou Port,railway=station; station=subway,OSM 节点
+node/11170912279,西丽,地铁站,南山区,22.5836964,113.9494105,https://www.openstreetmap.org/node/11170912279,西丽,Xili,railway=station; station=subway,OSM 节点
+node/11136083090,西丽湖,地铁站,南山区,22.5964998,113.96054,https://www.openstreetmap.org/node/11136083090,西丽湖,Xili Lake,railway=station; station=subway,OSM 节点
+node/6715085275,赤湾,地铁站,南山区,22.4822397,113.8925041,https://www.openstreetmap.org/node/6715085275,赤湾,Chiwan,railway=station; station=subway,OSM 节点
+node/6836123693,铁路公园,地铁站,南山区,22.5053459,113.8853899,https://www.openstreetmap.org/node/6836123693,铁路公园,Railway Park,railway=station; station=subway,OSM 节点
+node/5214636458,长岭陂,地铁站,南山区,22.602214,114.0053542,https://www.openstreetmap.org/node/5214636458,长岭陂,Changlingpi,railway=station; station=subway,OSM 节点
+node/12456016669,高新中,地铁站,南山区,22.5499638,113.9404361,https://www.openstreetmap.org/node/12456016669,高新中,Hi-Tech Central,railway=station; station=subway,OSM 节点
+node/13411831087,高新北,地铁站,南山区,22.5597727,113.9405968,https://www.openstreetmap.org/node/13411831087,高新北,Hi-Tech North,railway=station; station=subway,OSM 节点
+node/7051840950,高新南,地铁站,南山区,22.5357515,113.9464973,https://www.openstreetmap.org/node/7051840950,高新南,High-Tech South,railway=station; station=subway,OSM 节点
+node/6690635993,高新园,地铁站,南山区,22.5432309,113.9491278,https://www.openstreetmap.org/node/6690635993,高新园,Hi-Tech Park,railway=station; station=subway,OSM 节点
+node/6696703922,鲤鱼门,地铁站,南山区,22.5350655,113.8985018,https://www.openstreetmap.org/node/6696703922,鲤鱼门,Liyumen,railway=station; station=subway,OSM 节点
+node/9062205660,龙井,地铁站,南山区,22.5671739,113.9697761,https://www.openstreetmap.org/node/9062205660,龙井,Longjing,railway=station; station=subway,OSM 节点
+node/10293033266,东纵纪念馆,地铁站,坪山区,22.6887952,114.3508246,https://www.openstreetmap.org/node/10293033266,东纵纪念馆,Dongjiang Column Memorial Hall,railway=station; station=subway,OSM 节点
+node/10293033263,六和,地铁站,坪山区,22.6986338,114.3328291,https://www.openstreetmap.org/node/10293033263,六和,Liuhe,railway=station; station=subway,OSM 节点
+node/10095643509,坑梓,地铁站,坪山区,22.747963,114.3659273,https://www.openstreetmap.org/node/10095643509,坑梓,Kengzi,railway=station; station=subway,OSM 节点
+node/10095666539,坪山中心,地铁站,坪山区,22.7114263,114.3472175,https://www.openstreetmap.org/node/10095666539,坪山中心,Pingshan Center,railway=station; station=subway,OSM 节点
+node/10095666552,坪山围,地铁站,坪山区,22.6939867,114.3387403,https://www.openstreetmap.org/node/10095666552,坪山围,Pingshanwei,railway=station; station=subway,OSM 节点
+node/10293033264,坪山围,地铁站,坪山区,22.6940392,114.3374248,https://www.openstreetmap.org/node/10293033264,坪山围,Pingshanwei,railway=station; station=subway,OSM 节点
+node/10095666547,坪山广场,地铁站,坪山区,22.7043154,114.3437061,https://www.openstreetmap.org/node/10095666547,坪山广场,Pingshan Square,railway=station; station=subway,OSM 节点
+node/10293033265,坪环,地铁站,坪山区,22.6880888,114.3416582,https://www.openstreetmap.org/node/10293033265,坪环,Pinghuan,railway=station; station=subway,OSM 节点
+node/10293033271,技术大学,地铁站,坪山区,22.7010346,114.3954865,https://www.openstreetmap.org/node/10293033271,技术大学,Technology University,railway=station; station=subway,OSM 节点
+node/10293033262,新和,地铁站,坪山区,22.706018,114.330522,https://www.openstreetmap.org/node/10293033262,新和,Xinhe,railway=station; station=subway,OSM 节点
+node/10293033267,沙壆,地铁站,坪山区,22.689146,114.3598624,https://www.openstreetmap.org/node/10293033267,沙壆,Shabo,railway=station; station=subway,OSM 节点
+node/10095563966,沙田,地铁站,坪山区,22.7587003,114.3955296,https://www.openstreetmap.org/node/10095563966,沙田,Shatian,railway=station; station=subway,OSM 节点
+node/10293033268,燕子湖,地铁站,坪山区,22.6910981,114.3700908,https://www.openstreetmap.org/node/10293033268,燕子湖,Yanzihu,railway=station; station=subway,OSM 节点
+node/10292274127,田心,地铁站,坪山区,22.6963691,114.4093087,https://www.openstreetmap.org/node/10292274127,田心,Tianxin,railway=station; station=subway,OSM 节点
+node/10293033269,石井,地铁站,坪山区,22.6945466,114.3782412,https://www.openstreetmap.org/node/10293033269,石井,Shijing,railway=station; station=subway,OSM 节点
+node/10095666557,锦龙,地铁站,坪山区,22.6829134,114.3289793,https://www.openstreetmap.org/node/10095666557,锦龙,Jinlong,railway=station; station=subway,OSM 节点
+node/13414740925,溪涌,地铁站,大鹏新区,22.6146852,114.354987,https://www.openstreetmap.org/node/13414740925,溪涌,Xichong,railway=station; station=subway,OSM 节点
+node/13411831078,上屋,地铁站,宝安区,22.691432,113.9348217,https://www.openstreetmap.org/node/13411831078,上屋,Shangwu,railway=station; station=subway,OSM 节点
+node/9062166395,上屋,地铁站,宝安区,22.6920966,113.9336428,https://www.openstreetmap.org/node/9062166395,上屋,Shangwu,railway=station; station=subway,OSM 节点
+node/10210999447,上川,地铁站,宝安区,22.5797596,113.891464,https://www.openstreetmap.org/node/10210999447,上川,Shangchuan,railway=station; station=subway,OSM 节点
+node/9062180233,临海,地铁站,宝安区,22.5472917,113.8843099,https://www.openstreetmap.org/node/9062180233,临海,Linhai,railway=station; station=subway,OSM 节点
+node/9392555713,会展城,地铁站,宝安区,22.7150388,113.7646171,https://www.openstreetmap.org/node/9392555713,会展城,Convention & Exhibition City,railway=station; station=subway,OSM 节点
+node/9327070286,兴东,地铁站,宝安区,22.5847838,113.9140174,https://www.openstreetmap.org/node/9327070286,兴东,Xingdong,railway=station; station=subway,OSM 节点
+node/10211015156,兴围,地铁站,宝安区,22.6459396,113.8294921,https://www.openstreetmap.org/node/10211015156,兴围,Xingwei,railway=station; station=subway,OSM 节点
+node/6503565376,后亭,地铁站,宝安区,22.7555536,113.8217817,https://www.openstreetmap.org/node/6503565376,后亭,Houting,railway=station; station=subway,OSM 节点
+node/12054570025,后瑞,地铁站,宝安区,22.6317812,113.830368,https://www.openstreetmap.org/node/12054570025,后瑞,Hourui,railway=station; station=subway,OSM 节点
+node/6745707524,固戍,地铁站,宝安区,22.6037783,113.8420114,https://www.openstreetmap.org/node/6745707524,固戍,Gushu,railway=station; station=subway,OSM 节点
+node/9392555715,国展,地铁站,宝安区,22.6982687,113.773343,https://www.openstreetmap.org/node/9392555715,国展,Shenzhen World,railway=station; station=subway,OSM 节点
+node/9392555714,国展北,地铁站,宝安区,22.708033,113.7718269,https://www.openstreetmap.org/node/9392555714,国展北,Shenzhen World North,railway=station; station=subway,OSM 节点
+node/9372270382,国展南,地铁站,宝安区,22.6867052,113.7730651,https://www.openstreetmap.org/node/9372270382,国展南,Shenzhen World South,railway=station; station=subway,OSM 节点
+node/6745707522,坪洲,地铁站,宝安区,22.571935,113.8657455,https://www.openstreetmap.org/node/6745707522,坪洲,Pingzhou,railway=station; station=subway,OSM 节点
+node/5214804362,塘尾,地铁站,宝安区,22.704935,113.8128202,https://www.openstreetmap.org/node/5214804362,塘尾,Tangwei,railway=station; station=subway,OSM 节点
+node/9062166396,官田,地铁站,宝安区,22.6862306,113.944825,https://www.openstreetmap.org/node/9062166396,官田,Guantian,railway=station; station=subway,OSM 节点
+node/6696703919,宝体,地铁站,宝安区,22.5632358,113.8764671,https://www.openstreetmap.org/node/6696703919,宝体,Bao'an Stadium,railway=station; station=subway,OSM 节点
+node/9327070289,宝华,地铁站,宝安区,22.5527242,113.8802114,https://www.openstreetmap.org/node/9327070289,宝华,Baohua,railway=station; station=subway,OSM 节点
+node/6503565371,宝安,地铁站,宝安区,22.5577281,113.8755026,https://www.openstreetmap.org/node/6503565371,宝安,Bao’an,railway=station; station=subway,OSM 节点
+node/6753412231,宝安中心,地铁站,宝安区,22.5576373,113.8823152,https://www.openstreetmap.org/node/6753412231,宝安中心,Bao'an Center,railway=station; station=subway,OSM 节点
+node/10210999455,宝安客运站,地铁站,宝安区,22.5925216,113.8786706,https://www.openstreetmap.org/node/10210999455,宝安客运站,Bao'an Passenger Transport Terminal,railway=station; station=subway,OSM 节点
+node/10210999457,宝田一路,地铁站,宝安区,22.5976255,113.8735497,https://www.openstreetmap.org/node/10210999457,宝田一路,Baotian 1st Road,railway=station; station=subway,OSM 节点
+node/10210999458,平峦山,地铁站,宝安区,22.6064509,113.864776,https://www.openstreetmap.org/node/10210999458,平峦山,Pingluan Hill,railway=station; station=subway,OSM 节点
+node/13411831081,应人石,地铁站,宝安区,22.647062,113.921597,https://www.openstreetmap.org/node/13411831081,应人石,Yingrenshi,railway=station; station=subway,OSM 节点
+node/10211015190,怀德,地铁站,宝安区,22.6693828,113.8140415,https://www.openstreetmap.org/node/10211015190,怀德,Huaide,railway=station; station=subway,OSM 节点
+node/6694397104,新安,地铁站,宝安区,22.550747,113.8895625,https://www.openstreetmap.org/node/6694397104,新安,Xin'an,railway=station; station=subway,OSM 节点
+node/10211004524,新安公园,地铁站,宝安区,22.5652752,113.9059616,https://www.openstreetmap.org/node/10211004524,新安公园,Xin'an Park,railway=station; station=subway,OSM 节点
+node/12736073519,朗下,地铁站,宝安区,22.7703924,113.8130269,https://www.openstreetmap.org/node/12736073519,朗下,Langxia,railway=station; station=subway,OSM 节点
+node/6503565373,机场,地铁站,宝安区,22.626387,113.8089739,https://www.openstreetmap.org/node/6503565373,机场,Airport,railway=station; station=subway,OSM 节点
+node/10240270984,机场东,地铁站,宝安区,22.6499762,113.8176005,https://www.openstreetmap.org/node/10240270984,机场东,Airport East,railway=station; station=subway,OSM 节点
+node/9392555711,机场北,地铁站,宝安区,22.6541954,113.7932431,https://www.openstreetmap.org/node/9392555711,机场北,Airport North,railway=station; station=subway,OSM 节点
+node/6503565377,松岗,地铁站,宝安区,22.7751914,113.8246153,https://www.openstreetmap.org/node/6503565377,松岗,Songgang,railway=station; station=subway,OSM 节点
+node/9062166385,松岗公园,地铁站,宝安区,22.7812914,113.8446568,https://www.openstreetmap.org/node/9062166385,松岗公园,Songgang Park,railway=station; station=subway,OSM 节点
+node/5214804361,桥头,地铁站,宝安区,22.6910062,113.8059431,https://www.openstreetmap.org/node/5214804361,桥头,Qiaotou,railway=station; station=subway,OSM 节点
+node/10211015204,桥头西,地铁站,宝安区,22.6857775,113.7923365,https://www.openstreetmap.org/node/10211015204,桥头西,Qiaotou West,railway=station; station=subway,OSM 节点
+node/12456098439,步涌,地铁站,宝安区,22.7610369,113.8074361,https://www.openstreetmap.org/node/12456098439,步涌,Buchong,railway=station; station=subway,OSM 节点
+node/5214804366,沙井,地铁站,宝安区,22.7335893,113.8194007,https://www.openstreetmap.org/node/5214804366,沙井,Shajing,railway=station; station=subway,OSM 节点
+node/12456098440,沙井古墟,地铁站,宝安区,22.7472142,113.8034169,https://www.openstreetmap.org/node/12456098440,沙井古墟,Shajing Ancient Market,railway=station; station=subway,OSM 节点
+node/12456098441,沙蚝,地铁站,宝安区,22.7425196,113.7966431,https://www.openstreetmap.org/node/12456098441,沙蚝,Shahao,railway=station; station=subway,OSM 节点
+node/9327070287,洪浪北,地铁站,宝安区,22.5777172,113.9057795,https://www.openstreetmap.org/node/9327070287,洪浪北,Honglang North,railway=station; station=subway,OSM 节点
+node/10210999451,流塘,地铁站,宝安区,22.5866899,113.8846491,https://www.openstreetmap.org/node/10210999451,流塘,Liutang,railway=station; station=subway,OSM 节点
+node/10111133614,海上田园东,地铁站,宝安区,22.7339933,113.7761111,https://www.openstreetmap.org/node/10111133614,海上田园东,Waterlands Resort East,railway=station; station=subway,OSM 节点
+node/10223660399,海上田园南,地铁站,宝安区,22.721462,113.7693877,https://www.openstreetmap.org/node/10223660399,海上田园南,Waterlands Resort South,railway=station; station=subway,OSM 节点
+node/9062166384,溪头,地铁站,宝安区,22.7773794,113.831993,https://www.openstreetmap.org/node/9062166384,溪头,Xitou,railway=station; station=subway,OSM 节点
+node/9327070288,灵芝,地铁站,宝安区,22.5719966,113.8992269,https://www.openstreetmap.org/node/9327070288,灵芝,Lingzhi,railway=station; station=subway,OSM 节点
+node/13411831079,石岩,地铁站,宝安区,22.6831567,113.9334435,https://www.openstreetmap.org/node/13411831079,石岩,Shiyan,railway=station; station=subway,OSM 节点
+node/6503565379,碧头,地铁站,宝安区,22.7862306,113.8149923,https://www.openstreetmap.org/node/6503565379,碧头,Bitou,railway=station; station=subway,OSM 节点
+node/6503565372,碧海湾,地铁站,宝安区,22.5787973,113.8502805,https://www.openstreetmap.org/node/6503565372,碧海湾,Bihaiwan,railway=station; station=subway,OSM 节点
+node/10211015183,福围,地铁站,宝安区,22.6598467,113.8163368,https://www.openstreetmap.org/node/10211015183,福围,Fuwei,railway=station; station=subway,OSM 节点
+node/10223660408,福永,地铁站,宝安区,22.6783466,113.802612,https://www.openstreetmap.org/node/10223660408,福永,Fuyong,railway=station; station=subway,OSM 节点
+node/6503565375,福永,地铁站,宝安区,22.6761845,113.8009422,https://www.openstreetmap.org/node/6503565375,福永,Fuyong,railway=station; station=subway,OSM 节点
+node/10223660404,福海西,地铁站,宝安区,22.6912156,113.7843254,https://www.openstreetmap.org/node/10223660404,福海西,Fuhai West,railway=station; station=subway,OSM 节点
+node/13411831080,罗租,地铁站,宝安区,22.6709615,113.9288007,https://www.openstreetmap.org/node/13411831080,罗租,Luozu,railway=station; station=subway,OSM 节点
+node/9062180232,翻身,地铁站,宝安区,22.5629304,113.8884582,https://www.openstreetmap.org/node/9062180232,翻身,Fanshen,railway=station; station=subway,OSM 节点
+node/12456098442,蚝乡,地铁站,宝安区,22.7434607,113.785069,https://www.openstreetmap.org/node/12456098442,蚝乡,Haoxiang,railway=station; station=subway,OSM 节点
+node/6745707523,西乡,地铁站,宝安区,22.5790602,113.8569798,https://www.openstreetmap.org/node/6745707523,西乡,Xixiang,railway=station; station=subway,OSM 节点
+node/10210999462,西乡桃源,地铁站,宝安区,22.6140896,113.8573436,https://www.openstreetmap.org/node/10210999462,西乡桃源,Xixiang Taoyuan,railway=station; station=subway,OSM 节点
+node/10210999468,钟屋南,地铁站,宝安区,22.6218178,113.854091,https://www.openstreetmap.org/node/10210999468,钟屋南,Zhongwu South,railway=station; station=subway,OSM 节点
+node/5214804364,马安山,地铁站,宝安区,22.7198095,113.8119522,https://www.openstreetmap.org/node/5214804364,马安山,Ma'anshan,railway=station; station=subway,OSM 节点
+node/10211015152,黄田,地铁站,宝安区,22.6339294,113.8401573,https://www.openstreetmap.org/node/10211015152,黄田,Huangtian,railway=station; station=subway,OSM 节点
+node/11455834335,大梅沙,地铁站,盐田区,22.5969907,114.3030268,https://www.openstreetmap.org/node/11455834335,大梅沙,Dameisha,railway=station; station=subway,OSM 节点
+node/11455834336,小梅沙,地铁站,盐田区,22.6044816,114.3210895,https://www.openstreetmap.org/node/11455834336,小梅沙,Xiaomeisha,railway=station; station=subway,OSM 节点
+node/8057913436,沙头角,地铁站,盐田区,22.5572091,114.2181995,https://www.openstreetmap.org/node/8057913436,沙头角,Shatoujiao,railway=station; station=subway,OSM 节点
+node/8057913437,海山,地铁站,盐田区,22.5583269,114.2328208,https://www.openstreetmap.org/node/8057913437,海山,Haishan,railway=station; station=subway,OSM 节点
+node/8057913439,深外高中,地铁站,盐田区,22.5865573,114.2397357,https://www.openstreetmap.org/node/8057913439,深外高中,Shenwai Senior Campus,railway=station; station=subway,OSM 节点
+node/11455834334,盐田墟,地铁站,盐田区,22.5902298,114.2709224,https://www.openstreetmap.org/node/11455834334,盐田墟,Yantianxu,railway=station; station=subway,OSM 节点
+node/6673778587,盐田港西,地铁站,盐田区,22.5649112,114.2416805,https://www.openstreetmap.org/node/6673778587,盐田港西,Yantian Port West,railway=station; station=subway,OSM 节点
+node/6673770869,盐田路,地铁站,盐田区,22.5912403,114.2503375,https://www.openstreetmap.org/node/6673770869,盐田路,Yantian Road,railway=station; station=subway,OSM 节点
+node/11455834333,鸿安围,地铁站,盐田区,22.5934152,114.2593103,https://www.openstreetmap.org/node/11455834333,鸿安围,Honganwei,railway=station; station=subway,OSM 节点
+node/10694413854,上梅林,地铁站,福田区,22.5730589,114.0544128,https://www.openstreetmap.org/node/10694413854,上梅林,Shangmeilin,railway=station; station=subway,OSM 节点
+node/9062301334,上梅林,地铁站,福田区,22.5711039,114.0553309,https://www.openstreetmap.org/node/9062301334,上梅林,Shangmeilin,railway=station; station=subway,OSM 节点
+node/9062205661,上沙,地铁站,福田区,22.527363,114.0306045,https://www.openstreetmap.org/node/9062205661,上沙,Shangsha,railway=station; station=subway,OSM 节点
+node/9062301332,下梅林,地铁站,福田区,22.5684708,114.036884,https://www.openstreetmap.org/node/9062301332,下梅林,Xiameilin,railway=station; station=subway,OSM 节点
+node/9062301244,下沙,地铁站,福田区,22.5316545,114.0186343,https://www.openstreetmap.org/node/9062301244,下沙,Xiasha,railway=station; station=subway,OSM 节点
+node/14137759351,会展中心,地铁站,福田区,22.5371759,114.0560103,https://www.openstreetmap.org/node/14137759351,会展中心,Convention & Exhibition Center,railway=station; station=subway,OSM 节点
+node/9062166401,体育中心,地铁站,福田区,22.5573278,114.0906136,https://www.openstreetmap.org/node/9062166401,体育中心,Sports Center,railway=station; station=subway,OSM 节点
+node/6715085262,侨香,地铁站,福田区,22.5524763,114.0093299,https://www.openstreetmap.org/node/6715085262,侨香,Qiaoxiang,railway=station; station=subway,OSM 节点
+node/9062166400,八卦岭,地铁站,福田区,22.5633716,114.0888193,https://www.openstreetmap.org/node/9062166400,八卦岭,Bagualing,railway=station; station=subway,OSM 节点
+node/9062205666,八卦岭,地铁站,福田区,22.5645218,114.0900008,https://www.openstreetmap.org/node/9062205666,八卦岭,Bagualing,railway=station; station=subway,OSM 节点
+node/11955045287,农林,地铁站,福田区,22.5432833,114.0132044,https://www.openstreetmap.org/node/11955045287,农林,Nonglin,railway=station; station=subway,OSM 节点
+node/7484104362,冬瓜岭,地铁站,福田区,22.5635058,114.0624693,https://www.openstreetmap.org/node/7484104362,冬瓜岭,Donggualing,railway=station; station=subway,OSM 节点
+node/6715085281,华强北,地铁站,福田区,22.547012,114.0802516,https://www.openstreetmap.org/node/6715085281,华强北,Huaqiang North,railway=station; station=subway,OSM 节点
+node/9061469964,华强北,地铁站,福田区,22.5456566,114.0816792,https://www.openstreetmap.org/node/9061469964,华强北,Huaqiang North,railway=station; station=subway,OSM 节点
+node/12456075427,华强南,地铁站,福田区,22.5407047,114.0829812,https://www.openstreetmap.org/node/12456075427,华强南,Huaqiang South,railway=station; station=subway,OSM 节点
+node/9328278154,华强南,地铁站,福田区,22.539951,114.0816593,https://www.openstreetmap.org/node/9328278154,华强南,Huaqiang South,railway=station; station=subway,OSM 节点
+node/6696703920,华强路,地铁站,福田区,22.5430403,114.0799442,https://www.openstreetmap.org/node/6696703920,华强路,Huaqiang Road,railway=station; station=subway,OSM 节点
+node/9310728711,华新‎,地铁站,福田区,22.5517929,114.0817703,https://www.openstreetmap.org/node/9310728711,华新‎,Huaxin,railway=station; station=subway,OSM 节点
+node/7828966426,孖岭,地铁站,福田区,22.5700289,114.0617322,https://www.openstreetmap.org/node/7828966426,孖岭,Maling,railway=station; station=subway,OSM 节点
+node/9062301335,孖岭,地铁站,福田区,22.5711352,114.0631448,https://www.openstreetmap.org/node/9062301335,孖岭,Maling,railway=station; station=subway,OSM 节点
+node/11105039836,安托山,地铁站,福田区,22.5516507,114.0012596,https://www.openstreetmap.org/node/11105039836,安托山,Antuo Hill,railway=station; station=subway,OSM 节点
+node/14137759350,少年宫‎,地铁站,福田区,22.5505521,114.0557715,https://www.openstreetmap.org/node/14137759350,少年宫‎,Children's Palace,railway=station; station=subway,OSM 节点
+node/6753412234,岗厦,地铁站,福田区,22.5375885,114.0629464,https://www.openstreetmap.org/node/6753412234,岗厦,Gangxia,railway=station; station=subway,OSM 节点
+node/6715085280,岗厦北,地铁站,福田区,22.5434393,114.0642711,https://www.openstreetmap.org/node/6715085280,岗厦北,Gangxia North,railway=station; station=subway,OSM 节点
+node/7878057037,岗厦北,地铁站,福田区,22.5427932,114.0628443,https://www.openstreetmap.org/node/7878057037,岗厦北,Gangxia North,railway=station; station=subway,OSM 节点
+node/6715085279,市民中心,地铁站,福田区,22.5433288,114.0567044,https://www.openstreetmap.org/node/6715085279,市民中心,Civic Center,railway=station; station=subway,OSM 节点
+node/9062016302,市民中心,地铁站,福田区,22.5444314,114.0558554,https://www.openstreetmap.org/node/9062016302,市民中心,Civic Center,railway=station; station=subway,OSM 节点
+node/1716044103,景田,地铁站,福田区,22.5561853,114.0385546,https://www.openstreetmap.org/node/1716044103,景田,Jingtian,railway=station; station=subway,OSM 节点
+node/9062301331,梅景,地铁站,福田区,22.5635951,114.0329297,https://www.openstreetmap.org/node/9062301331,梅景,Meijing,railway=station; station=subway,OSM 节点
+node/9062301333,梅村,地铁站,福田区,22.5711785,114.0471738,https://www.openstreetmap.org/node/9062301333,梅村,Meicun,railway=station; station=subway,OSM 节点
+node/9328278156,沙尾,地铁站,福田区,22.5234511,114.0375543,https://www.openstreetmap.org/node/9328278156,沙尾,Shawei,railway=station; station=subway,OSM 节点
+node/9062301243,深圳湾公园,地铁站,福田区,22.5244887,113.9879978,https://www.openstreetmap.org/node/9062301243,深圳湾公园,Shenzhen Bay Park,railway=station; station=subway,OSM 节点
+node/6703013761,深康,地铁站,福田区,22.5492913,113.9936907,https://www.openstreetmap.org/node/6703013761,深康,Shenkang,railway=station; station=subway,OSM 节点
+node/6715085282,燕南,地铁站,福田区,22.5471651,114.086904,https://www.openstreetmap.org/node/6715085282,燕南,Yannan,railway=station; station=subway,OSM 节点
+node/9062205665,皇岗口岸,地铁站,福田区,22.5242384,114.0690028,https://www.openstreetmap.org/node/9062205665,皇岗口岸,Huanggang Checkpoint,railway=station; station=subway,OSM 节点
+node/9062205663,皇岗村,地铁站,福田区,22.5258467,114.0539512,https://www.openstreetmap.org/node/9062205663,皇岗村,Huanggangcun,railway=station; station=subway,OSM 节点
+node/9326974496,益田,地铁站,福田区,22.5188095,114.0458971,https://www.openstreetmap.org/node/9326974496,益田,Yitian,railway=station; station=subway,OSM 节点
+node/9061718476,石厦,地铁站,福田区,22.5264428,114.048444,https://www.openstreetmap.org/node/9061718476,石厦,Shixia,railway=station; station=subway,OSM 节点
+node/8058139791,福保,地铁站,福田区,22.5107821,114.051075,https://www.openstreetmap.org/node/8058139791,福保,Futian Bonded Area,railway=station; station=subway,OSM 节点
+node/12456075426,福星,地铁站,福田区,22.5401886,114.0763,https://www.openstreetmap.org/node/12456075426,福星,Fuxing,railway=station; station=subway,OSM 节点
+node/7920720341,福民,地铁站,福田区,22.5278525,114.0630578,https://www.openstreetmap.org/node/7920720341,福民,Fumin,railway=station; station=subway,OSM 节点
+node/9062047168,福民,地铁站,福田区,22.5259347,114.0596709,https://www.openstreetmap.org/node/9062047168,福民,Fumin,railway=station; station=subway,OSM 节点
+node/6503565380,福田,地铁站,福田区,22.5427538,114.0482367,https://www.openstreetmap.org/node/6503565380,福田,Futian,railway=station; station=subway,OSM 节点
+node/10736155854,福田口岸,地铁站,福田区,22.5179435,114.0627302,https://www.openstreetmap.org/node/10736155854,福田口岸,Futian Checkpoint,railway=station; station=subway,OSM 节点
+node/7878125028,福田口岸,地铁站,福田区,22.5184181,114.0640577,https://www.openstreetmap.org/node/7878125028,福田口岸,Futian Checkpoint,railway=station; station=subway,OSM 节点
+node/6694397103,科学馆,地铁站,福田区,22.54331,114.0897584,https://www.openstreetmap.org/node/6694397103,科学馆,Science Museum,railway=station; station=subway,OSM 节点
+node/9062180186,科学馆,地铁站,福田区,22.5421181,114.0912017,https://www.openstreetmap.org/node/9062180186,科学馆,Science Museum,railway=station; station=subway,OSM 节点
+node/6690635994,竹子林,地铁站,福田区,22.5363142,114.0090381,https://www.openstreetmap.org/node/6690635994,竹子林,Zhuzilin,railway=station; station=subway,OSM 节点
+node/9062166398,翰岭,地铁站,福田区,22.5769536,114.0637871,https://www.openstreetmap.org/node/9062166398,翰岭,Hanling,railway=station; station=subway,OSM 节点
+node/9326930437,莲花北,地铁站,福田区,22.5634938,114.0543283,https://www.openstreetmap.org/node/9326930437,莲花北,Lianhua North,railway=station; station=subway,OSM 节点
+node/7828966427,莲花村,地铁站,福田区,22.5513659,114.0626684,https://www.openstreetmap.org/node/7828966427,莲花村,Lianhuacun,railway=station; station=subway,OSM 节点
+node/9061785126,莲花西,地铁站,福田区,22.5498083,114.0449155,https://www.openstreetmap.org/node/9061785126,莲花西,Lianhua West,railway=station; station=subway,OSM 节点
+node/6753412233,购物公园,地铁站,福田区,22.5373797,114.0496547,https://www.openstreetmap.org/node/6753412233,购物公园,Shopping Park,railway=station; station=subway,OSM 节点
+node/9061718477,购物公园,地铁站,福田区,22.5365689,114.0479575,https://www.openstreetmap.org/node/9061718477,购物公园,Shopping Park,railway=station; station=subway,OSM 节点
+node/9328278155,赤尾,地铁站,福田区,22.5345383,114.0787937,https://www.openstreetmap.org/node/9328278155,赤尾,Chiwei,railway=station; station=subway,OSM 节点
+node/5214901838,车公庙,地铁站,福田区,22.5388378,114.0226605,https://www.openstreetmap.org/node/5214901838,车公庙,Chegongmiao,railway=station; station=subway,OSM 节点
+node/9061718478,通新岭‎,地铁站,福田区,22.5517636,114.0910395,https://www.openstreetmap.org/node/9061718478,通新岭‎,Tongxinling,railway=station; station=subway,OSM 节点
+node/9062301328,香梅,地铁站,福田区,22.5482775,114.0342936,https://www.openstreetmap.org/node/9062301328,香梅,Xiangmei,railway=station; station=subway,OSM 节点
+node/6715085277,香梅北,地铁站,福田区,22.5566537,114.0278197,https://www.openstreetmap.org/node/6715085277,香梅北,Xiangmei North,railway=station; station=subway,OSM 节点
+node/6715099886,香蜜,地铁站,福田区,22.555735,114.0185933,https://www.openstreetmap.org/node/6715099886,香蜜,Xiangmi,railway=station; station=subway,OSM 节点
+node/6694397105,香蜜湖,地铁站,福田区,22.541655,114.0336141,https://www.openstreetmap.org/node/6694397105,香蜜湖,Xiangmihu,railway=station; station=subway,OSM 节点
+node/9310728712,黄木岗,地铁站,福田区,22.5585802,114.0821888,https://www.openstreetmap.org/node/9310728712,黄木岗,Huangmugang,railway=station; station=subway,OSM 节点
+node/13415094322,东门,地铁站,罗湖区,22.5456006,114.1118849,https://www.openstreetmap.org/node/13415094322,东门,Dongmen,railway=station; station=subway,OSM 节点
+node/9062301479,人民南,地铁站,罗湖区,22.5380996,114.1131281,https://www.openstreetmap.org/node/9062301479,人民南,Renmin South,railway=station; station=subway,OSM 节点
+node/8057913443,仙湖路,地铁站,罗湖区,22.5667032,114.1613528,https://www.openstreetmap.org/node/8057913443,仙湖路,Xianhu Road,railway=station; station=subway,OSM 节点
+node/9062301480,向西村,地铁站,罗湖区,22.5425522,114.1206023,https://www.openstreetmap.org/node/9062301480,向西村,Xiangxicun,railway=station; station=subway,OSM 节点
+node/9062301475,园岭,地铁站,罗湖区,22.5588156,114.0994748,https://www.openstreetmap.org/node/9062301475,园岭,Yuanling,railway=station; station=subway,OSM 节点
+node/6696703921,国贸,地铁站,罗湖区,22.5424182,114.113907,https://www.openstreetmap.org/node/6696703921,国贸,Guomao,railway=station; station=subway,OSM 节点
+node/9061785129,大剧院,地铁站,罗湖区,22.5440073,114.102858,https://www.openstreetmap.org/node/9061785129,大剧院,Grand Theater,railway=station; station=subway,OSM 节点
+node/6516267187,太安,地铁站,罗湖区,22.576969,114.1322063,https://www.openstreetmap.org/node/6516267187,太安,Tai'an,railway=station; station=subway,OSM 节点
+node/9327070280,布心,地铁站,罗湖区,22.583567,114.1329871,https://www.openstreetmap.org/node/9327070280,布心,Buxin,railway=station; station=subway,OSM 节点
+node/9327070279,怡景,地铁站,罗湖区,22.5587011,114.134958,https://www.openstreetmap.org/node/9327070279,怡景,Yijing,railway=station; station=subway,OSM 节点
+node/9062301481,文锦,地铁站,罗湖区,22.5450815,114.1259145,https://www.openstreetmap.org/node/9062301481,文锦,Wenjin,railway=station; station=subway,OSM 节点
+node/9061785132,新秀,地铁站,罗湖区,22.5505114,114.144064,https://www.openstreetmap.org/node/9061785132,新秀,Xinxiu,railway=station; station=subway,OSM 节点
+node/9310728714,晒布,地铁站,罗湖区,22.5521161,114.1176854,https://www.openstreetmap.org/node/9310728714,晒布,Shaibu,railway=station; station=subway,OSM 节点
+node/8058110130,梧桐山南,地铁站,罗湖区,22.5604931,114.1783052,https://www.openstreetmap.org/node/8058110130,梧桐山南,Wutong Mountain South,railway=station; station=subway,OSM 节点
+node/9326974494,水贝,地铁站,罗湖区,22.5768941,114.1196698,https://www.openstreetmap.org/node/9326974494,水贝,Shuibei,railway=station; station=subway,OSM 节点
+node/9062301337,泥岗,地铁站,罗湖区,22.5702261,114.0920496,https://www.openstreetmap.org/node/9062301337,泥岗,Nigang,railway=station; station=subway,OSM 节点
+node/9310690694,洪湖‎,地铁站,罗湖区,22.5686556,114.1173197,https://www.openstreetmap.org/node/9310690694,洪湖‎,Honghu,railway=station; station=subway,OSM 节点
+node/13415058655,湖贝,地铁站,罗湖区,22.5466951,114.1184144,https://www.openstreetmap.org/node/13415058655,湖贝,Hubei,railway=station; station=subway,OSM 节点
+node/6715085284,湖贝,地铁站,罗湖区,22.5472278,114.120443,https://www.openstreetmap.org/node/6715085284,湖贝,Hubei,railway=station; station=subway,OSM 节点
+node/6491337279,田贝‎,地铁站,罗湖区,22.5699902,114.1249897,https://www.openstreetmap.org/node/6491337279,田贝‎,Tianbei,railway=station; station=subway,OSM 节点
+node/9310690695,笋岗,地铁站,罗湖区,22.5658661,114.1058553,https://www.openstreetmap.org/node/9310690695,笋岗,Sungang,railway=station; station=subway,OSM 节点
+node/9062301476,红岭,地铁站,罗湖区,22.5510292,114.0994499,https://www.openstreetmap.org/node/9062301476,红岭,Hongling,railway=station; station=subway,OSM 节点
+node/9062301474,红岭北,地铁站,罗湖区,22.5646871,114.0994515,https://www.openstreetmap.org/node/9062301474,红岭北,Hongling North,railway=station; station=subway,OSM 节点
+node/13414894549,红岭南,地铁站,罗湖区,22.5411579,114.1009321,https://www.openstreetmap.org/node/13414894549,红岭南,Hongling South,railway=station; station=subway,OSM 节点
+node/9062301477,红岭南,地铁站,罗湖区,22.5423222,114.0998324,https://www.openstreetmap.org/node/9062301477,红岭南,Hongling South,railway=station; station=subway,OSM 节点
+node/6753412235,罗湖,地铁站,罗湖区,22.5333117,114.1131787,https://www.openstreetmap.org/node/6753412235,罗湖,Luohu,railway=station; station=subway,OSM 节点
+node/10100989453,罗湖北,地铁站,罗湖区,22.5832668,114.1079213,https://www.openstreetmap.org/node/10100989453,罗湖北,Luohu North,railway=station; station=subway,OSM 节点
+node/9310728713,翠竹,地铁站,罗湖区,22.5589208,114.1247615,https://www.openstreetmap.org/node/9310728713,翠竹,Cuizhu,railway=station; station=subway,OSM 节点
+node/5214588594,老街,地铁站,罗湖区,22.5472942,114.1108594,https://www.openstreetmap.org/node/5214588594,老街,Laojie,railway=station; station=subway,OSM 节点
+node/5214690548,草埔,地铁站,罗湖区,22.5870347,114.1113561,https://www.openstreetmap.org/node/5214690548,草埔,Caopu,railway=station; station=subway,OSM 节点
+node/6673778672,莲塘,地铁站,罗湖区,22.566851,114.1692648,https://www.openstreetmap.org/node/6673778672,莲塘,Liantang,railway=station; station=subway,OSM 节点
+node/8057913442,莲塘口岸,地铁站,罗湖区,22.5559169,114.1502297,https://www.openstreetmap.org/node/8057913442,莲塘口岸,Liantang Checkpoint,railway=station; station=subway,OSM 节点
+node/9062166399,银湖,地铁站,罗湖区,22.571339,114.0842819,https://www.openstreetmap.org/node/9062166399,银湖,Yinhu,railway=station; station=subway,OSM 节点
+node/9062301478,鹿丹村,地铁站,罗湖区,22.5383111,114.1038014,https://www.openstreetmap.org/node/9062301478,鹿丹村,Ludancun,railway=station; station=subway,OSM 节点
+node/5448623264,黄贝岭,地铁站,罗湖区,22.5488036,114.1313834,https://www.openstreetmap.org/node/5448623264,黄贝岭,Huangbeiling,railway=station; station=subway,OSM 节点
+node/5214753192,上塘,地铁站,龙华区,22.6397935,114.0078394,https://www.openstreetmap.org/node/5214753192,上塘,Shangtang,railway=station; station=subway,OSM 节点
+node/3617121259,上芬,地铁站,龙华区,22.6432622,114.0115626,https://www.openstreetmap.org/node/3617121259,上芬,Shangfen,railway=station; station=subway,OSM 节点
+node/3617131451,元芬,地铁站,龙华区,22.6591092,114.0001724,https://www.openstreetmap.org/node/3617131451,元芬,Yuanfen,railway=station; station=subway,OSM 节点
+node/6222340013,松元厦,地铁站,龙华区,22.7237695,114.0596364,https://www.openstreetmap.org/node/6222340013,松元厦,Songyuanxia,railway=station; station=subway,OSM 节点
+node/9062166397,梅林关,地铁站,龙华区,22.5970587,114.0482581,https://www.openstreetmap.org/node/9062166397,梅林关,Meilinguan,railway=station; station=subway,OSM 节点
+node/5214753204,民乐,地铁站,龙华区,22.5969602,114.0435674,https://www.openstreetmap.org/node/5214753204,民乐,Minle,railway=station; station=subway,OSM 节点
+node/2301385055,民治,地铁站,龙华区,22.6203757,114.0360964,https://www.openstreetmap.org/node/2301385055,民治,Minzhi,railway=station; station=subway,OSM 节点
+node/14137759349,深圳北站,地铁站,龙华区,22.6131112,114.0252378,https://www.openstreetmap.org/node/14137759349,深圳北站,Shenzhen North Railway Station,railway=station; station=subway,OSM 节点
+node/5214753183,清湖,地铁站,龙华区,22.6667447,114.0314394,https://www.openstreetmap.org/node/5214753183,清湖,Qinghu,railway=station; station=subway,OSM 节点
+node/6222320312,清湖北,地铁站,龙华区,22.6750063,114.0354054,https://www.openstreetmap.org/node/6222320312,清湖北,Qinghu North,railway=station; station=subway,OSM 节点
+node/6222340026,牛湖,地铁站,龙华区,22.7265964,114.0825092,https://www.openstreetmap.org/node/6222340026,牛湖,Niuhu,railway=station; station=subway,OSM 节点
+node/5214753201,白石龙,地铁站,龙华区,22.6041719,114.0373808,https://www.openstreetmap.org/node/5214753201,白石龙,Baishilong,railway=station; station=subway,OSM 节点
+node/6222320327,竹村,地铁站,龙华区,22.6895676,114.0351793,https://www.openstreetmap.org/node/6222320327,竹村,Zhucun,railway=station; station=subway,OSM 节点
+node/14137759348,红山,地铁站,龙华区,22.6246058,114.0184316,https://www.openstreetmap.org/node/14137759348,红山,Hongshan,railway=station; station=subway,OSM 节点
+node/6222320336,茜坑,地铁站,龙华区,22.7006976,114.0361803,https://www.openstreetmap.org/node/6222320336,茜坑,Xikeng,railway=station; station=subway,OSM 节点
+node/6222320418,观澜,地铁站,龙华区,22.7179901,114.049869,https://www.openstreetmap.org/node/6222320418,观澜,Guanlan,railway=station; station=subway,OSM 节点
+node/6222340011,观澜湖,地铁站,龙华区,22.7244021,114.0715019,https://www.openstreetmap.org/node/6222340011,观澜湖,Mission Hills,railway=station; station=subway,OSM 节点
+node/6222320387,长湖,地铁站,龙华区,22.7135204,114.0395846,https://www.openstreetmap.org/node/6222320387,长湖,Changhu,railway=station; station=subway,OSM 节点
+node/3617131554,阳台山东,地铁站,龙华区,22.6707384,113.9866003,https://www.openstreetmap.org/node/3617131554,阳台山东,Yangtai Mountain East,railway=station; station=subway,OSM 节点
+node/5214753186,龙华,地铁站,龙华区,22.6543198,114.0173562,https://www.openstreetmap.org/node/5214753186,龙华,Longhua,railway=station; station=subway,OSM 节点
+node/5214753189,龙胜,地铁站,龙华区,22.6474027,114.0070801,https://www.openstreetmap.org/node/5214753189,龙胜,Longsheng,railway=station; station=subway,OSM 节点
+node/7725723555,上李朗,地铁站,龙岗区,22.6566764,114.1218689,https://www.openstreetmap.org/node/7725723555,上李朗,Shanglilang,railway=station; station=subway,OSM 节点
+node/9327070284,上水径,地铁站,龙岗区,22.6247573,114.1001008,https://www.openstreetmap.org/node/9327070284,上水径,Shangshuijing,railway=station; station=subway,OSM 节点
+node/9327070283,下水径,地铁站,龙岗区,22.6175061,114.1055805,https://www.openstreetmap.org/node/9327070283,下水径,Xiashuijing,railway=station; station=subway,OSM 节点
+node/5214690540,丹竹头,地铁站,龙岗区,22.6224991,114.1430562,https://www.openstreetmap.org/node/5214690540,丹竹头,Danzhutou,railway=station; station=subway,OSM 节点
+node/7828966422,五和,地铁站,龙岗区,22.6289355,114.0556458,https://www.openstreetmap.org/node/7828966422,五和,Wuhe,railway=station; station=subway,OSM 节点
+node/12456213364,低碳城,地铁站,龙岗区,22.7739622,114.2848736,https://www.openstreetmap.org/node/12456213364,低碳城,Low Carbon City,railway=station; station=subway,OSM 节点
+node/7828966423,光雅园,地铁站,龙岗区,22.6191375,114.0557217,https://www.openstreetmap.org/node/7828966423,光雅园,Guangyayuan,railway=station; station=subway,OSM 节点
+node/5214690537,六约,地铁站,龙岗区,22.6370828,114.1757313,https://www.openstreetmap.org/node/5214690537,六约,Liuyue,railway=station; station=subway,OSM 节点
+node/10100938009,六约北,地铁站,龙岗区,22.645337,114.1707378,https://www.openstreetmap.org/node/10100938009,六约北,Liuyue North,railway=station; station=subway,OSM 节点
+node/9063423492,凉帽山,地铁站,龙岗区,22.6489575,114.1135848,https://www.openstreetmap.org/node/9063423492,凉帽山,Liangmao Hill,railway=station; station=subway,OSM 节点
+node/7828966419,华为,地铁站,龙岗区,22.6531258,114.0620241,https://www.openstreetmap.org/node/7828966419,华为,Huawei,railway=station; station=subway,OSM 节点
+node/7725723560,华南城,地铁站,龙岗区,22.6785574,114.1172129,https://www.openstreetmap.org/node/7725723560,华南城,Huanancheng,railway=station; station=subway,OSM 节点
+node/7828966424,南坑,地铁站,龙岗区,22.6139872,114.0554796,https://www.openstreetmap.org/node/7828966424,南坑,Nankeng,railway=station; station=subway,OSM 节点
+node/10095666583,南约,地铁站,龙岗区,22.6907639,114.272893,https://www.openstreetmap.org/node/10095666583,南约,Nanyue,railway=station; station=subway,OSM 节点
+node/5214690116,南联,地铁站,龙岗区,22.7248176,114.2607467,https://www.openstreetmap.org/node/5214690116,南联,Nanlian,railway=station; station=subway,OSM 节点
+node/7725723557,双拥街,地铁站,龙岗区,22.7011655,114.1277003,https://www.openstreetmap.org/node/7725723557,双拥街,Shuangyong Street,railway=station; station=subway,OSM 节点
+node/10293033249,双龙,地铁站,龙岗区,22.7321167,114.2723894,https://www.openstreetmap.org/node/10293033249,双龙,Shuanglong,railway=station; station=subway,OSM 节点
+node/13100011086,吉溪,地铁站,龙岗区,22.6632515,114.2277539,https://www.openstreetmap.org/node/13100011086,吉溪,Jixi,railway=station; station=subway,OSM 节点
+node/6503518107,吉祥,地铁站,龙岗区,22.7123307,114.2395268,https://www.openstreetmap.org/node/6503518107,吉祥,Jixiang,railway=station; station=subway,OSM 节点
+node/10100937997,四联,地铁站,龙岗区,22.6513088,114.1880265,https://www.openstreetmap.org/node/10100937997,四联,Silian,railway=station; station=subway,OSM 节点
+node/10293033232,回龙埔,地铁站,龙岗区,22.7319875,114.2310832,https://www.openstreetmap.org/node/10293033232,回龙埔,Huilongpu,railway=station; station=subway,OSM 节点
+node/13100011084,园山,地铁站,龙岗区,22.6483337,114.2331871,https://www.openstreetmap.org/node/13100011084,园山,Yuanshan,railway=station; station=subway,OSM 节点
+node/13100011080,园山西坑,地铁站,龙岗区,22.6188804,114.2201636,https://www.openstreetmap.org/node/13100011080,园山西坑,Yuanshan Xikeng,railway=station; station=subway,OSM 节点
+node/9327070285,坂田,地铁站,龙岗区,22.6299949,114.0650979,https://www.openstreetmap.org/node/9327070285,坂田,Bantian,railway=station; station=subway,OSM 节点
+node/7828966421,坂田北,地铁站,龙岗区,22.6375807,114.0582273,https://www.openstreetmap.org/node/7828966421,坂田北,Bantian North,railway=station; station=subway,OSM 节点
+node/12457778944,坪地六联,地铁站,龙岗区,22.7896962,114.3171939,https://www.openstreetmap.org/node/12457778944,坪地六联,Pingdi Liulian,railway=station; station=subway,OSM 节点
+node/10293033261,坪山,地铁站,龙岗区,22.7086738,114.3227002,https://www.openstreetmap.org/node/10293033261,坪山,Pingshan,railway=station; station=subway,OSM 节点
+node/12456213365,坪西,地铁站,龙岗区,22.7659289,114.2772728,https://www.openstreetmap.org/node/12456213365,坪西,Pingxi,railway=station; station=subway,OSM 节点
+node/10095666626,坳背,地铁站,龙岗区,22.6718343,114.2087583,https://www.openstreetmap.org/node/10095666626,坳背,Aobei,railway=station; station=subway,OSM 节点
+node/1943751544,塘坑,地铁站,龙岗区,22.6423791,114.1877011,https://www.openstreetmap.org/node/1943751544,塘坑,Tangkeng,railway=station; station=subway,OSM 节点
+node/13100011085,大安,地铁站,龙岗区,22.6577327,114.2310491,https://www.openstreetmap.org/node/13100011085,大安,Da'an,railway=station; station=subway,OSM 节点
+node/13100011083,大康,地铁站,龙岗区,22.6420133,114.2245329,https://www.openstreetmap.org/node/13100011083,大康,Dakang,railway=station; station=subway,OSM 节点
+node/5214690543,大芬,地铁站,龙岗区,22.6169094,114.133358,https://www.openstreetmap.org/node/5214690543,大芬,Dafen,railway=station; station=subway,OSM 节点
+node/10293010307,大运,地铁站,龙岗区,22.6886005,114.222823,https://www.openstreetmap.org/node/10293010307,大运,Universiade,railway=station; station=subway,OSM 节点
+node/10292274131,大运中心,地铁站,龙岗区,22.6983619,114.2156531,https://www.openstreetmap.org/node/10292274131,大运中心,Universiade Center,railway=station; station=subway,OSM 节点
+node/13100011081,安良,地铁站,龙岗区,22.6305497,114.2149402,https://www.openstreetmap.org/node/13100011081,安良,Anliang,railway=station; station=subway,OSM 节点
+node/10095666581,宝龙,地铁站,龙岗区,22.6911903,114.2929874,https://www.openstreetmap.org/node/10095666581,宝龙,Baolong,railway=station; station=subway,OSM 节点
+node/10293033258,宝龙同乐,地铁站,龙岗区,22.7120271,114.3074206,https://www.openstreetmap.org/node/10293033258,宝龙同乐,Baolong Tongle,railway=station; station=subway,OSM 节点
+node/12456213362,富坪,地铁站,龙岗区,22.7828303,114.30587,https://www.openstreetmap.org/node/12456213362,富坪,Fuping,railway=station; station=subway,OSM 节点
+node/10293033233,尚景,地铁站,龙岗区,22.7321725,114.2388844,https://www.openstreetmap.org/node/10293033233,尚景,Shangjing,railway=station; station=subway,OSM 节点
+node/7828966418,岗头,地铁站,龙岗区,22.6595311,114.0666044,https://www.openstreetmap.org/node/7828966418,岗头,Gangtou,railway=station; station=subway,OSM 节点
+node/10095666597,嶂背,地铁站,龙岗区,22.6947375,114.2453158,https://www.openstreetmap.org/node/10095666597,嶂背,Zhangbei,railway=station; station=subway,OSM 节点
+node/5214636453,布吉,地铁站,龙岗区,22.6044178,114.1165075,https://www.openstreetmap.org/node/5214636453,布吉,Buji,railway=station; station=subway,OSM 节点
+node/7725723558,平湖,地铁站,龙岗区,22.6964501,114.1208844,https://www.openstreetmap.org/node/7725723558,平湖,Pinghu,railway=station; station=subway,OSM 节点
+node/10293033226,愉园,地铁站,龙岗区,22.7311092,114.2184935,https://www.openstreetmap.org/node/10293033226,愉园,Yuyuan,railway=station; station=subway,OSM 节点
+node/10293033250,新塘围,地铁站,龙岗区,22.7284271,114.2811942,https://www.openstreetmap.org/node/10293033250,新塘围,Xintangwei,railway=station; station=subway,OSM 节点
+node/12456213366,新生,地铁站,龙岗区,22.7508486,114.2781868,https://www.openstreetmap.org/node/12456213366,新生,Xinsheng,railway=station; station=subway,OSM 节点
+node/7725723554,木古,地铁站,龙岗区,22.6726222,114.1173404,https://www.openstreetmap.org/node/7725723554,木古,Mugu,railway=station; station=subway,OSM 节点
+node/5214636451,木棉湾,地铁站,龙岗区,22.6097289,114.1252705,https://www.openstreetmap.org/node/5214636451,木棉湾,Mumianwan,railway=station; station=subway,OSM 节点
+node/9328198579,杨美,地铁站,龙岗区,22.6292497,114.0751147,https://www.openstreetmap.org/node/9328198579,杨美,Yangmei,railway=station; station=subway,OSM 节点
+node/12456213367,梨园,地铁站,龙岗区,22.7373526,114.2769189,https://www.openstreetmap.org/node/12456213367,梨园,Liyuan,railway=station; station=subway,OSM 节点
+node/5214690534,横岗,地铁站,龙岗区,22.6512666,114.2041621,https://www.openstreetmap.org/node/5214690534,横岗,Henggang,railway=station; station=subway,OSM 节点
+node/5214690531,永湖,地铁站,龙岗区,22.6618394,114.2132222,https://www.openstreetmap.org/node/5214690531,永湖,Yonghu,railway=station; station=subway,OSM 节点
+node/5214690522,爱联,地铁站,龙岗区,22.7003234,114.229612,https://www.openstreetmap.org/node/5214690522,爱联,Ailian,railway=station; station=subway,OSM 节点
+node/7828966416,甘坑,地铁站,龙岗区,22.6503232,114.1009526,https://www.openstreetmap.org/node/7828966416,甘坑,Gankeng,railway=station; station=subway,OSM 节点
+node/12456213363,白石塘,地铁站,龙岗区,22.7779096,114.2978188,https://www.openstreetmap.org/node/12456213363,白石塘,Baishitang,railway=station; station=subway,OSM 节点
+node/9327070281,百鸽笼,地铁站,龙岗区,22.5973734,114.1253278,https://www.openstreetmap.org/node/9327070281,百鸽笼,Baigelong,railway=station; station=subway,OSM 节点
+node/10293033241,盛平,地铁站,龙岗区,22.7344012,114.247672,https://www.openstreetmap.org/node/10293033241,盛平,Shengping,railway=station; station=subway,OSM 节点
+node/10100989433,石芽岭,地铁站,龙岗区,22.6311356,114.1328049,https://www.openstreetmap.org/node/10100989433,石芽岭,Shiyaling,railway=station; station=subway,OSM 节点
+node/13100011082,福坑,地铁站,龙岗区,22.6385104,114.2172785,https://www.openstreetmap.org/node/13100011082,福坑,Fukeng,railway=station; station=subway,OSM 节点
+node/7725723559,禾花,地铁站,龙岗区,22.6891196,114.1159797,https://www.openstreetmap.org/node/7725723559,禾花,,railway=station; station=subway,OSM 节点
+node/5214690528,荷坳,地铁站,龙岗区,22.6759094,114.2194854,https://www.openstreetmap.org/node/5214690528,荷坳,He'ao,railway=station; station=subway,OSM 节点
+node/7828966420,贝尔路,地铁站,龙岗区,22.6442907,114.0612505,https://www.openstreetmap.org/node/7828966420,贝尔路,Bei'er Road,railway=station; station=subway,OSM 节点
+node/13100011087,金源,地铁站,龙岗区,22.6759777,114.226688,https://www.openstreetmap.org/node/13100011087,金源,Jinyuan,railway=station; station=subway,OSM 节点
+node/9327070282,长龙,地铁站,龙岗区,22.6110137,114.1082962,https://www.openstreetmap.org/node/9327070282,长龙,Changlong,railway=station; station=subway,OSM 节点
+node/7828966425,雅宝,地铁站,龙岗区,22.6062604,114.0551348,https://www.openstreetmap.org/node/7828966425,雅宝,Yabao,railway=station; station=subway,OSM 节点
+node/7828966417,雪象,地铁站,龙岗区,22.6597064,114.0736029,https://www.openstreetmap.org/node/7828966417,雪象,Xuexiang,railway=station; station=subway,OSM 节点
+node/10293010302,黄阁坑,地铁站,龙岗区,22.7220594,114.2133411,https://www.openstreetmap.org/node/10293010302,黄阁坑,Huanggekeng,railway=station; station=subway,OSM 节点
+node/10293033255,龙东,地铁站,龙岗区,22.7244754,114.2915182,https://www.openstreetmap.org/node/10293033255,龙东,Longdong,railway=station; station=subway,OSM 节点
+node/10293033244,龙园,地铁站,龙岗区,22.7338548,114.261476,https://www.openstreetmap.org/node/10293033244,龙园,Longyuan,railway=station; station=subway,OSM 节点
+node/10292274128,龙城公园,地铁站,龙岗区,22.7072487,114.2135657,https://www.openstreetmap.org/node/10292274128,龙城公园,Longcheng Park,railway=station; station=subway,OSM 节点
+node/5214690111,龙城广场,地铁站,龙岗区,22.7197393,114.2498,https://www.openstreetmap.org/node/5214690111,龙城广场,Longcheng Square,railway=station; station=subway,OSM 节点

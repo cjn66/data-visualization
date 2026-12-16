@@ -1,0 +1,11 @@
+.streamlit/secrets.toml
+.streamlit/secrets.toml.*
+.env
+.env.*
+.venv/
+.build/
+.chart-data-*/
+__pycache__/
+*.py[cod]
+~$*
+data/raw/osm_districts.json
