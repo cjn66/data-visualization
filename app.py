@@ -362,7 +362,7 @@ def main():
     places = place_dictionary(filtered)
     explore, official, notes, planning, online = st.tabs(
         ["旅游看板", "官方名录", "文旅线路与点评", "行程规划", "高德地图"],
-        key="workspace", on_change="rerun",
+        key="workspace", on_change="rerun", bind="query-params",
     )
     with explore:
         overview(filtered, full)

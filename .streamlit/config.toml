@@ -1,7 +1,12 @@
 [global]
 developmentMode = false
 
+[server]
+address = "127.0.0.1"
+port = 8516
+
 [browser]
+serverAddress = "127.0.0.1"
 gatherUsageStats = false
 
 [theme]

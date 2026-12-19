@@ -4,11 +4,16 @@
 
 ## 运行看板
 
-解压 ZIP，在项目目录使用 Python 3.12。首次安装依赖后，Windows 可以双击 `启动看板.cmd`，也可以执行下列命令。项目自带完整分析结果。
+请先完整解压 ZIP，并保留 `data` 和 `results` 文件夹。可按需要选择以下入口。
+
+- **直接查看**　双击 `amap_map.html`，可以离线切换查看高德步行路线截图、综合图和十项分析图。
+- **使用完整看板**　Windows 双击 `启动看板.cmd`，等待浏览器自动打开。运行期间保持命令窗口开启。看板运行后，HTML 里的「打开实时地图」会直达地图页。[本机看板](http://127.0.0.1:8516/)
+
+在新电脑上使用 Python 3.12，先在项目目录安装依赖。也可以通过命令行启动看板。
 
 ```powershell
 python -m pip install -r requirements.txt
-python -m streamlit run app.py --server.address 127.0.0.1
+python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8516
 ```
 
 看板包含地点筛选、地铁可达性指标、可缩放地图、十项研究图表、两类官方名录和多日行程。进入「文旅线路与点评」，可从五条官方 City Walk 主题线路中选择站点，也可查看六则带出处的游客点评摘要。在「行程规划」中可调整天数、检查站间距离并下载 CSV。在线底图需要访问地图瓦片服务，空间散点、名录、点评摘记与本地行程可离线演示。要从数据表重新计算十项分析，在项目目录执行 `python run_analysis.py`。

@@ -36,6 +36,23 @@ a { display:inline-block; color:#166348; margin:3px 0 10px }
 ol { padding-left:22px; margin:10px 0 }
 li { padding:4px 0 }
 small { display:block; color:#657c70; margin-top:8px }
+body.preview { background:#f3f6f3 }
+#preview { width:min(1080px,94%); margin:clamp(12px,4vw,48px) auto; padding-bottom:24px }
+#preview header { background:#123c30; border-radius:16px; padding:clamp(18px,3vw,34px); color:white }
+#preview h1 { font-size:clamp(24px,4vw,36px); margin:0 0 6px }
+#preview p { margin:5px 0; color:#e0ebe4 }
+#preview .actions { margin-top:18px }
+#preview a { margin:0; padding:9px 17px; border-radius:8px; font-weight:600; text-decoration:none;
+  background:#d4ed91; color:#143e2d }
+#preview a + a { background:#f1f7f3 }
+#preview #launchHint { margin:14px 0 0; font-size:13px }
+#preview .gallery { margin-top:18px; padding:clamp(12px,2vw,22px); background:white;
+  border:1px solid #d9e4dc; border-radius:16px }
+#preview label { font-weight:600 }
+#view { max-width:100% }
+#preview img { display:block; width:100%; height:auto; margin-top:15px }
+#preview figcaption { margin-top:13px; color:#4a6357 }
+#preview figure { margin:0 }
 @media(max-width:650px){
  main { grid-template-columns:1fr; grid-template-rows:260px 1fr; height:460px }
  aside { padding:10px 14px; border-top:1px solid #d9e4dc; border-left:0 }
@@ -44,6 +61,41 @@ small { display:block; color:#657c70; margin-top:8px }
 </style>
 </head>
 <body>
+<section id="preview" hidden>
+  <header>
+    <h1>深圳旅行规划师</h1>
+    <p>浏览高德实测路线和深圳旅游资源分析图，或进入看板选择自己的行程。</p>
+    <div class="actions">
+      <a href="http://127.0.0.1:8516/?workspace=高德地图">打开实时地图</a>
+      <a href="http://127.0.0.1:8516/">进入完整看板</a>
+    </div>
+    <p id="launchHint" role="status">使用实时功能时，先双击同一文件夹里的「启动看板.cmd」，运行期间保持命令窗口开启。</p>
+  </header>
+  <section class="gallery">
+    <div class="actions">
+      <label for="view">离线预览</label>
+      <select id="view">
+        <option value="data/amap_route_demo.png">莲花山公园 → 关山月美术馆</option>
+        <option value="results/figures/00_overview.png">旅游资源综合分析</option>
+        <option value="results/figures/01_park_districts.png">各区公园数量</option>
+        <option value="results/figures/02_park_types.png">分区公园类型热图</option>
+        <option value="results/figures/03_park_growth.png">公园名录年度变化</option>
+        <option value="results/figures/04_park_area.png">不同公园类型的面积</option>
+        <option value="results/figures/05_attraction_grade.png">A级景区等级与分区构成</option>
+        <option value="results/figures/06_city_mix.png">公园与A级景区的区级配比</option>
+        <option value="results/figures/07_poi_categories.png">旅游点位类别与A级景区覆盖</option>
+        <option value="results/figures/08_kmeans.png">K-means 地理分组</option>
+        <option value="results/figures/09_dbscan.png">DBSCAN 点位密集区</option>
+        <option value="results/figures/10_metro_access.png">到最近地铁站的空间距离</option>
+      </select>
+    </div>
+    <figure>
+      <img id="figure" alt="">
+      <figcaption id="caption" role="status"></figcaption>
+    </figure>
+  </section>
+</section>
+<div id="live">
 <nav aria-label="地图功能">
   <button data-tab="route" aria-pressed="true">路线规划</button>
   <button data-tab="dining" aria-pressed="false">周边餐饮</button>
@@ -71,14 +123,68 @@ small { display:block; color:#657c70; margin-top:8px }
   </aside>
 </main>
 <small>路程和预计用时以查询结果为准。地点评分与人均消费仅在高德提供时显示。</small>
+</div>
 <script>
 "use strict";
 const byId = id => document.getElementById(id);
 const sections = { route: "路线规划", dining: "周边餐饮", search: "地点搜索" };
-const input = new TextDecoder().decode(Uint8Array.from(
-  atob(location.hash.slice(1).replace(/-/g,"+").replace(/_/g,"/")), ch => ch.charCodeAt(0)
-));
-const stops = JSON.parse(input);
+const webKey = "__AMAP_JS_KEY__";
+function readStops() {
+  if (!/^[a-f0-9]{32}$/i.test(webKey) || !location.hash) return [];
+  try {
+    const bytes = atob(location.hash.slice(1).replace(/-/g,"+").replace(/_/g,"/"));
+    const items = JSON.parse(new TextDecoder().decode(Uint8Array.from(bytes, ch => ch.charCodeAt(0))));
+    if (!Array.isArray(items) || items.length > 2) return [];
+    const valid = items.every(item => typeof item?.name === "string" && Array.isArray(item.point)
+      && item.point.length === 2 && item.point.every(Number.isFinite));
+    return valid ? items : [];
+  } catch {
+    return [];
+  }
+}
+const stops = readStops();
+
+function showPreview() {
+  document.body.classList.add("preview");
+  byId("live").hidden = true;
+  byId("preview").hidden = false;
+  const view = byId("view");
+  const figure = byId("figure");
+  const caption = byId("caption");
+  function showFigure() {
+    figure.hidden = false;
+    figure.alt = view.selectedOptions[0].textContent;
+    figure.src = view.value;
+    caption.textContent = view.selectedIndex === 0
+      ? "2026 年 12 月 16 日高德查询记录 · 步行 1.38 公里，约 19 分钟 · 驾车 2.04 公里，约 11 分钟"
+      : figure.alt;
+  }
+  figure.onerror = () => {
+    figure.hidden = true;
+    caption.textContent = "找不到配套图片。请将整个项目解压到同一个文件夹，再打开 amap_map.html。";
+  };
+  view.onchange = showFigure;
+  showFigure();
+  for (const link of document.querySelectorAll("#preview a")) {
+    link.onclick = async event => {
+      event.preventDefault();
+      const hint = byId("launchHint");
+      hint.textContent = "正在连接本机看板…";
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 3000);
+      try {
+        await fetch(new URL("/_stcore/health", link.href), {
+          mode:"no-cors", cache:"no-store", signal:controller.signal
+        });
+        location.assign(link.href);
+      } catch {
+        hint.textContent = "暂时连不上本机看板。请双击「启动看板.cmd」，等待浏览器自动打开。下方仍可切换查看路线和分析图。";
+      } finally {
+        clearTimeout(timeout);
+      }
+    };
+  }
+}
 let map, locations = [], routing, pins = [], resultsPins = [], activeTab = "route";
 let generation = 0, timer, ready = false, busy = false;
 const statusBox = byId("status"), results = byId("results");
@@ -252,14 +358,18 @@ function initialize() {
     });
   } catch { failed("NETWORK_ERROR"); }
 }
-window.addEventListener("hashchange", () => location.reload());
-window._AMapSecurityConfig = {serviceHost: location.origin + location.pathname.replace(/\/map$/, "/_AMapService")};
-const sdk = document.createElement("script");
-sdk.src = "https://webapi.amap.com/maps?v=2.0&key=__AMAP_JS_KEY__";
-sdk.onload = initialize;
-sdk.onerror = () => failed("NETWORK_ERROR");
-timer = setTimeout(() => failed("NETWORK_ERROR"), 25000);
-document.head.append(sdk);
+if (stops.length) {
+  window.addEventListener("hashchange", () => location.reload());
+  window._AMapSecurityConfig = {serviceHost: location.origin + location.pathname.replace(/\/map$/, "/_AMapService")};
+  const sdk = document.createElement("script");
+  sdk.src = "https://webapi.amap.com/maps?v=2.0&key=" + webKey;
+  sdk.onload = initialize;
+  sdk.onerror = () => failed("NETWORK_ERROR");
+  timer = setTimeout(() => failed("NETWORK_ERROR"), 25000);
+  document.head.append(sdk);
+} else {
+  showPreview();
+}
 </script>
 </body>
 </html>
